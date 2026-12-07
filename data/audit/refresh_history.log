@@ -158,3 +158,87 @@ Airport_Code  Year  DJPU_Total_Ton Reference_Source_ID  Reference_Total_Ton  Var
 ALL CHECKS PASSED!
 
 [SUCCESS] Live dataset refreshed & verified in 26.5s. Log: /home/runner/work/BEU-AAP-Dashboard/BEU-AAP-Dashboard/data/audit/refresh_history.log
+
+###########################################################################
+RUN_TIMESTAMP : 2026-12-07T06:46:36+00:00
+STATUS        : SUCCESS
+DURATION_SEC  : 49.2
+###########################################################################
+
+=================================================================
+[STEP] 1/3 Fetch live monthly data from Kemenhub DJPU (BEJ & AAP)
+=================================================================
+[DJPU] Fetching 192 airport-category-month pages (['BEJ', 'AAP'], 2023-2026)...
+  Progress: 24/192 completed
+  Progress: 48/192 completed
+  Progress: 72/192 completed
+  Progress: 96/192 completed
+  Progress: 120/192 completed
+  Progress: 144/192 completed
+  Progress: 168/192 completed
+  Progress: 192/192 completed
+[DJPU] Done. OK=96, NO_TABLE=96, ERROR=0
+[DJPU] Saved CSV : /home/runner/work/BEU-AAP-Dashboard/BEU-AAP-Dashboard/data/raw/djpu_raw_monthly.csv
+[DJPU] Saved JSON: /home/runner/work/BEU-AAP-Dashboard/BEU-AAP-Dashboard/data/raw/djpu_raw_monthly.json
+
+=================================================================
+[STEP] 2/3 Build Golden Dataset (CSV Star Schema + Power BI Excel)
+=================================================================
+[BUILD] Golden Dataset built successfully!
+  Fact_Cargo_Monthly rows : 188 (2023-01 .. 2026-11)
+  Excel Workbook          : /home/runner/work/BEU-AAP-Dashboard/BEU-AAP-Dashboard/data/curated/berau_cargo_powerbi_dataset.xlsx
+
+--- Annual Summary (Completed Months in Golden Fact) ---
+Airport_Code  Year  Months  Inbound_Ton  Outbound_Ton  Total_Ton  Flights  Passengers  Inbound_Share_%
+         AAP  2023      12     2926.750       580.714   3507.464     6766      733862             83.4
+         AAP  2024      12     3126.343       511.045   3637.388     7292      790558             86.0
+         AAP  2025      12     3768.276       441.286   4209.562     7172      759824             89.5
+         AAP  2026      11     2562.378       377.275   2939.653     5816      568218             87.2
+         BEJ  2023      12      615.140       356.381    971.521     6032      334676             63.3
+         BEJ  2024      12     1160.064       262.277   1422.341     5381      403760             81.6
+         BEJ  2025      12     1366.139       277.139   1643.278     5350      453781             83.1
+         BEJ  2026      11      364.689       216.977    581.666     2965      336110             62.7
+
+--- Cross-Source Annual Reconciliation ---
+Airport_Code  Year  DJPU_Total_Ton Reference_Source_ID  Reference_Total_Ton  Variance_Pct
+         AAP  2023        3507.464         UPBU_ANNUAL             3576.000          1.95
+         AAP  2024        3637.388         UPBU_ANNUAL             4183.670         15.02
+         AAP  2025        4209.562            NONE_YET                  NaN           NaN
+         AAP  2026        2939.653            NONE_YET                  NaN           NaN
+         BEJ  2022             NaN      BPS_STU_KALTIM             1040.200           NaN
+         BEJ  2023         971.521      BPS_STU_KALTIM             1012.700          4.24
+         BEJ  2023         971.521         UPBU_ANNUAL             1021.464          5.14
+         BEJ  2024        1422.341         UPBU_ANNUAL             1416.163         -0.43
+         BEJ  2025        1643.278     SATU_DATA_BERAU             1761.218          7.18
+         BEJ  2026         581.666            NONE_YET                  NaN           NaN
+
+=================================================================
+[STEP] 3/3 Verify dataset schema & reconciliation integrity
+=================================================================
+[PASS] File exists: fact_cargo_monthly_golden.csv — /home/runner/work/BEU-AAP-Dashboard/BEU-AAP-Dashboard/data/curated/fact_cargo_monthly_golden.csv
+[PASS] File exists: fact_cargo_monthly_wide.csv — /home/runner/work/BEU-AAP-Dashboard/BEU-AAP-Dashboard/data/curated/fact_cargo_monthly_wide.csv
+[PASS] File exists: dim_airport.csv — /home/runner/work/BEU-AAP-Dashboard/BEU-AAP-Dashboard/data/curated/dim_airport.csv
+[PASS] File exists: dim_date.csv — /home/runner/work/BEU-AAP-Dashboard/BEU-AAP-Dashboard/data/curated/dim_date.csv
+[PASS] File exists: dim_source.csv — /home/runner/work/BEU-AAP-Dashboard/BEU-AAP-Dashboard/data/curated/dim_source.csv
+[PASS] File exists: dim_event_annotations.csv — /home/runner/work/BEU-AAP-Dashboard/BEU-AAP-Dashboard/data/curated/dim_event_annotations.csv
+[PASS] File exists: reconciliation_annual_audit.csv — /home/runner/work/BEU-AAP-Dashboard/BEU-AAP-Dashboard/data/curated/reconciliation_annual_audit.csv
+[PASS] File exists: berau_cargo_powerbi_dataset.xlsx — /home/runner/work/BEU-AAP-Dashboard/BEU-AAP-Dashboard/data/curated/berau_cargo_powerbi_dataset.xlsx
+[PASS] File exists: berau_cargo_theme.json — /home/runner/work/BEU-AAP-Dashboard/BEU-AAP-Dashboard/powerbi/berau_cargo_theme.json
+[PASS] File exists: data_audit_log.json — /home/runner/work/BEU-AAP-Dashboard/BEU-AAP-Dashboard/data/audit/data_audit_log.json
+[PASS] Fact primary key unique — 188 rows, 188 unique keys
+[PASS] No negative cargo values
+[PASS] Exact kg -> Ton conversion — max_err=0.00000000
+[PASS] Long vs Wide total tonnage parity — long=18912.873 t, wide=18912.873 t
+[PASS] FK integrity: Airport_Code in Dim_Airport — airports=['AAP', 'BEJ']
+[PASS] FK integrity: Date in Dim_Date
+[PASS] FK integrity: Source_ID in Dim_Source
+[PASS] Dim_Date contiguous daily calendar (Power BI Time Intelligence ready) — 2022-01-01 to 2026-12-31 (1826 days)
+[PASS] Both BEJ and AAP present in Fact_Cargo_Monthly
+[PASS] BEJ 2024 total matches DJPU verified benchmark (~1,422.3 t) — actual=1422.341 t
+[PASS] BEJ 2025 total matches DJPU verified benchmark (~1,643.3 t) — actual=1643.278 t
+[PASS] Power BI Custom Theme JSON valid
+[PASS] Excel workbook contains all Star Schema sheets — sheets=['Fact_Cargo_Monthly', 'Dim_Airport', 'Dim_Date', 'Dim_Source', 'Dim_Events', 'Reconciliation_Annual', 'Fact_Monthly_Wide', 'Metadata_Refresh']
+
+ALL CHECKS PASSED!
+
+[SUCCESS] Live dataset refreshed & verified in 49.2s. Log: /home/runner/work/BEU-AAP-Dashboard/BEU-AAP-Dashboard/data/audit/refresh_history.log
