@@ -1,0 +1,1492 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Dashboard Kargo Udara — Bandara Kalimarau (BEJ) &amp; APT Pranoto (AAP)</title>
+  <meta name="description" content="Live Executive Dashboard tren kargo udara bulanan Bandara Kalimarau Berau (BEJ) dan pembanding APT Pranoto Samarinda (AAP), bersumber dari Kemenhub DJPU &amp; rekonsiliasi BPS/UPBU." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --navy: #0F2942;
+      --navy-soft: #163756;
+      --steel: #1B4965;
+      --amber: #E08E45;
+      --teal: #2A9D8F;
+      --sky: #5FA8D3;
+      --slate-900: #0F172A;
+      --slate-700: #334155;
+      --slate-500: #64748B;
+      --slate-300: #CBD5E1;
+      --slate-200: #E2E8F0;
+      --slate-100: #F1F5F9;
+      --bg: #F4F6F9;
+      --card: #FFFFFF;
+      --good: #1E8E5A;
+      --bad: #C0392B;
+      --radius: 10px;
+      --shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--slate-900);
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 16px 20px 36px;
+    }
+
+    /* Header Banner */
+    .header {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-soft) 100%);
+      color: #FFFFFF;
+      border-radius: 12px;
+      padding: 20px 24px;
+      box-shadow: 0 4px 14px rgba(15, 41, 66, 0.18);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .header-title {
+      font-size: clamp(1.05rem, 2.2vw, 1.45rem);
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      line-height: 1.25;
+    }
+
+    .header-sub {
+      font-size: 0.82rem;
+      color: var(--slate-300);
+      margin-top: 4px;
+    }
+
+    .header-meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .badge-live {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #F8FAFC;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .dot-live {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #34D399;
+      box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.25);
+    }
+
+    /* Page Tabs */
+    .nav-tabs {
+      display: inline-flex;
+      background: var(--card);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius);
+      padding: 4px;
+      gap: 4px;
+      box-shadow: var(--shadow);
+      margin-bottom: 14px;
+      width: auto;
+    }
+
+    .tab-btn {
+      border: none;
+      background: transparent;
+      color: var(--slate-700);
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      min-height: 42px;
+    }
+
+    .tab-btn:hover {
+      background: var(--slate-100);
+      color: var(--navy);
+    }
+
+    .tab-btn.active {
+      background: var(--navy);
+      color: #FFFFFF;
+      box-shadow: 0 2px 6px rgba(15, 41, 66, 0.22);
+    }
+
+    /* Filter Bar */
+    .filter-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1.6fr 1.3fr;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .filter-grid.p2-grid {
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 14px 16px;
+    }
+
+    .filter-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--slate-500);
+      margin-bottom: 8px;
+    }
+
+    .pill-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .pill-btn {
+      flex: 1 1 auto;
+      min-height: 40px;
+      padding: 8px 12px;
+      border: 1px solid var(--slate-200);
+      background: var(--slate-100);
+      color: var(--slate-700);
+      border-radius: 7px;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    .pill-btn:hover {
+      border-color: var(--steel);
+      color: var(--navy);
+    }
+
+    .pill-btn.active {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #FFFFFF;
+    }
+
+    /* KPI Row */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .kpi-card {
+      background: var(--card);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      border-top: 3px solid var(--steel);
+    }
+
+    .kpi-card.accent-navy { border-top-color: var(--navy); }
+    .kpi-card.accent-steel { border-top-color: var(--steel); }
+    .kpi-card.accent-amber { border-top-color: var(--amber); }
+    .kpi-card.accent-teal { border-top-color: var(--teal); }
+
+    .kpi-main {
+      padding: 14px 16px 12px;
+    }
+
+    .kpi-title {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--slate-500);
+      margin-bottom: 6px;
+    }
+
+    .kpi-value {
+      font-size: clamp(1.45rem, 2.5vw, 2.05rem);
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.02em;
+      color: var(--navy);
+      line-height: 1.15;
+    }
+
+    .kpi-value.steel { color: var(--steel); }
+    .kpi-value.amber { color: var(--amber); }
+    .kpi-value.teal { color: var(--teal); }
+
+    .kpi-sub {
+      background: #F8FAFC;
+      border-top: 1px solid var(--slate-200);
+      padding: 9px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.8rem;
+    }
+
+    .kpi-sub-label {
+      color: var(--slate-500);
+      font-weight: 600;
+      font-size: 0.74rem;
+    }
+
+    .kpi-sub-val {
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--slate-700);
+    }
+
+    .kpi-sub-val.pos { color: var(--good); }
+    .kpi-sub-val.neg { color: var(--bad); }
+
+    /* Compact KPI Card for Page 2 */
+    .kpi-compact {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .kpi-compact .kpi-value {
+      font-size: clamp(1.35rem, 2vw, 1.75rem);
+    }
+
+    /* Charts Grid */
+    .charts-p1 {
+      display: grid;
+      grid-template-columns: 1.55fr 1fr;
+      gap: 16px;
+    }
+
+    .charts-p2-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .charts-p2-bottom {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 16px;
+    }
+
+    .chart-card {
+      background: var(--card);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .chart-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    .chart-title {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .chart-hint {
+      font-size: 0.75rem;
+      color: var(--slate-500);
+    }
+
+    .chart-box {
+      position: relative;
+      width: 100%;
+      height: 390px;
+    }
+
+    .chart-box.sm {
+      height: 310px;
+    }
+
+    /* Reconciliation Table */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border-radius: 8px;
+      border: 1px solid var(--slate-200);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.82rem;
+      min-width: 560px;
+    }
+
+    thead th {
+      background: var(--navy);
+      color: #FFFFFF;
+      font-weight: 600;
+      text-align: left;
+      padding: 10px 12px;
+      white-space: nowrap;
+    }
+
+    thead th.num, tbody td.num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+
+    tbody td {
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--slate-200);
+      color: var(--slate-700);
+    }
+
+    tbody tr:nth-child(even) {
+      background: #F8FAFC;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .tag-airport {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.74rem;
+      color: #FFFFFF;
+    }
+
+    .tag-BEJ { background: var(--steel); }
+    .tag-AAP { background: var(--teal); }
+
+    .var-pill {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 5px;
+      font-weight: 600;
+      font-size: 0.76rem;
+      background: var(--slate-100);
+      color: var(--slate-700);
+    }
+
+    /* Page Sections */
+    .page-section { display: none; }
+    .page-section.active { display: block; }
+
+    /* Footer */
+    .footer {
+      margin-top: 22px;
+      padding-top: 14px;
+      border-top: 1px solid var(--slate-200);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.76rem;
+      color: var(--slate-500);
+    }
+
+    .footer a {
+      color: var(--steel);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .footer a:hover { text-decoration: underline; }
+
+    /* Loading & Error states */
+    .status-banner {
+      background: var(--card);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius);
+      padding: 36px 20px;
+      text-align: center;
+      color: var(--slate-700);
+      font-weight: 600;
+      box-shadow: var(--shadow);
+    }
+
+    .status-banner.error {
+      border-color: #FECACA;
+      background: #FEF2F2;
+      color: var(--bad);
+    }
+
+    /* Tablet Breakpoint */
+    @media (max-width: 1120px) {
+      .filter-grid,
+      .filter-grid.p2-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .charts-p1,
+      .charts-p2-row,
+      .charts-p2-bottom {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Mobile (HP) Breakpoint */
+    @media (max-width: 680px) {
+      .container {
+        padding: 10px 12px 28px;
+      }
+      .header {
+        padding: 15px 16px;
+        border-radius: 10px;
+      }
+      .header-sub {
+        font-size: 0.75rem;
+      }
+      .nav-tabs {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        width: 100%;
+      }
+      .tab-btn {
+        padding: 10px 8px;
+        font-size: 0.8rem;
+      }
+      .filter-grid,
+      .filter-grid.p2-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+      .pill-btn {
+        min-height: 44px;
+        font-size: 0.84rem;
+      }
+      .kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+      }
+      .kpi-main {
+        padding: 12px 12px 10px;
+      }
+      .kpi-title {
+        font-size: 0.66rem;
+      }
+      .kpi-value {
+        font-size: 1.38rem;
+      }
+      .kpi-sub {
+        padding: 8px 12px;
+        font-size: 0.73rem;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px;
+      }
+      .chart-card {
+        padding: 12px 12px 14px;
+      }
+      .chart-title {
+        font-size: 0.88rem;
+      }
+      .chart-box {
+        height: 295px;
+      }
+      .chart-box.sm {
+        height: 265px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Executive Header -->
+    <header class="header">
+      <div>
+        <h1 class="header-title">DASHBOARD TREN KARGO UDARA — BERAU (BEJ) &amp; SAMARINDA (AAP)</h1>
+        <p class="header-sub">Sumber Resmi: Kemenhub DJPU &amp; Rekonsiliasi BPS / UPBU &nbsp;|&nbsp; Satuan Baku: Metric Ton (t)</p>
+      </div>
+      <div class="header-meta">
+        <span class="badge-live"><span class="dot-live"></span><span id="metaCoverage">Memuat dataset live...</span></span>
+      </div>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav class="nav-tabs" role="tablist" aria-label="Halaman Dashboard">
+      <button class="tab-btn active" data-tab="page1" role="tab" aria-selected="true">1. Executive Overview</button>
+      <button class="tab-btn" data-tab="page2" role="tab" aria-selected="false">2. Benchmark BEJ vs AAP</button>
+    </nav>
+
+    <!-- Loading Indicator -->
+    <div id="loadingBox" class="status-banner">Memuat data statistik resmi terbaru dari repositori...</div>
+
+    <!-- ==================== PAGE 1: EXECUTIVE OVERVIEW ==================== -->
+    <main id="page1" class="page-section active" style="display:none;">
+      <!-- Filters -->
+      <section class="filter-grid" aria-label="Filter Utama">
+        <div class="card">
+          <div class="filter-label">Pilih Bandara</div>
+          <div class="pill-group" id="p1AirportPills"></div>
+        </div>
+        <div class="card">
+          <div class="filter-label">Pilih Tahun (Single-Click)</div>
+          <div class="pill-group" id="p1YearPills"></div>
+        </div>
+        <div class="card">
+          <div class="filter-label">Filter Arah Kargo</div>
+          <div class="pill-group" id="p1DirPills">
+            <button class="pill-btn active" data-dir="ALL">Semua Arah</button>
+            <button class="pill-btn" data-dir="IN">Masuk (Inbound)</button>
+            <button class="pill-btn" data-dir="OUT">Keluar (Outbound)</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 Symmetrical Executive KPIs (NO BEP) -->
+      <section class="kpi-grid" aria-label="Indikator Utama">
+        <div class="kpi-card accent-navy">
+          <div class="kpi-main">
+            <div class="kpi-title">Total Kargo (Ton)</div>
+            <div class="kpi-value" id="kpiTotal">—</div>
+          </div>
+          <div class="kpi-sub">
+            <span class="kpi-sub-label" id="kpiYoyLabel">Pertumbuhan YoY</span>
+            <span class="kpi-sub-val" id="kpiYoy">—</span>
+          </div>
+        </div>
+
+        <div class="kpi-card accent-steel">
+          <div class="kpi-main">
+            <div class="kpi-title">Kargo Masuk / Inbound (Ton)</div>
+            <div class="kpi-value steel" id="kpiInbound">—</div>
+          </div>
+          <div class="kpi-sub">
+            <span class="kpi-sub-label">Porsi Kargo Masuk</span>
+            <span class="kpi-sub-val" id="kpiInPct">—</span>
+          </div>
+        </div>
+
+        <div class="kpi-card accent-amber">
+          <div class="kpi-main">
+            <div class="kpi-title">Kargo Keluar / Outbound (Ton)</div>
+            <div class="kpi-value amber" id="kpiOutbound">—</div>
+          </div>
+          <div class="kpi-sub">
+            <span class="kpi-sub-label">Porsi Kargo Keluar</span>
+            <span class="kpi-sub-val" id="kpiOutPct">—</span>
+          </div>
+        </div>
+
+        <div class="kpi-card accent-teal">
+          <div class="kpi-main">
+            <div class="kpi-title">Annualized Run-Rate (Ton/Thn)</div>
+            <div class="kpi-value" id="kpiRunRate">—</div>
+          </div>
+          <div class="kpi-sub">
+            <span class="kpi-sub-label" id="kpiAvgLabel">Rata-rata / Bulan</span>
+            <span class="kpi-sub-val" id="kpiAvgMo">—</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Charts Row -->
+      <section class="charts-p1">
+        <div class="chart-card">
+          <div class="chart-header">
+            <h2 class="chart-title" id="p1MonthlyTitle">Tren Kargo Bulanan (Ton): Masuk vs Keluar &amp; 3M Moving Avg</h2>
+            <span class="chart-hint" id="p1MonthlyHint">Sentuh/arahkan kursor ke batang untuk detail penerbangan</span>
+          </div>
+          <div class="chart-box">
+            <canvas id="chartP1Monthly"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-header">
+            <h2 class="chart-title" id="p1YoyTitle">Pola Musiman Lintas Tahun (YoY)</h2>
+            <span class="chart-hint">Seluruh tahun tampil berdampingan</span>
+          </div>
+          <div class="chart-box">
+            <canvas id="chartP1Yoy"></canvas>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== PAGE 2: BENCHMARK BEJ VS AAP ==================== -->
+    <main id="page2" class="page-section">
+      <section class="filter-grid p2-grid" aria-label="Filter dan KPI Benchmark">
+        <div class="card">
+          <div class="filter-label">Pilih Tahun Benchmark (Untuk Rasio, Utilisasi &amp; Arah)</div>
+          <div class="pill-group" id="p2YearPills"></div>
+        </div>
+
+        <div class="card kpi-compact">
+          <div class="kpi-title">Rasio Skala AAP / BEJ</div>
+          <div class="kpi-value" id="p2ScaleRatio">—</div>
+        </div>
+
+        <div class="card kpi-compact">
+          <div class="kpi-title">Utilisasi BEJ 592 m&sup2; (t/m&sup2;/thn)</div>
+          <div class="kpi-value steel" id="p2BejUtil">—</div>
+        </div>
+
+        <div class="card kpi-compact">
+          <div class="kpi-title">Utilisasi AAP 1.148 m&sup2; (t/m&sup2;/thn)</div>
+          <div class="kpi-value teal" id="p2AapUtil">—</div>
+        </div>
+      </section>
+
+      <section class="charts-p2-row">
+        <div class="chart-card">
+          <div class="chart-header">
+            <h2 class="chart-title">Perbandingan Volume Kargo Tahunan: BEJ vs AAP (Ton)</h2>
+            <span class="chart-hint">Lintas seluruh tahun tersedia</span>
+          </div>
+          <div class="chart-box sm">
+            <canvas id="chartP2Annual"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-header">
+            <h2 class="chart-title" id="p2MixTitle">Struktur Arah Kargo (% Masuk vs % Keluar)</h2>
+            <span class="chart-hint">Pola dominasi arus masuk (&gt;80% di tahun penuh)</span>
+          </div>
+          <div class="chart-box sm">
+            <canvas id="chartP2Mix"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <section class="charts-p2-bottom">
+        <div class="chart-card">
+          <div class="chart-header">
+            <h2 class="chart-title">Intensitas Muatan per Penerbangan (kg/flight)</h2>
+            <span class="chart-hint">BEJ vs AAP lintas tahun</span>
+          </div>
+          <div class="chart-box sm">
+            <canvas id="chartP2Flight"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-header">
+            <h2 class="chart-title">Audit Rekonsiliasi Tahunan Lintas Sumber Resmi</h2>
+            <span class="chart-hint">Kemenhub DJPU vs BPS STU Kaltim vs UPBU / Satu Data</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Bandara</th>
+                  <th>Tahun</th>
+                  <th class="num">DJPU (Ton)</th>
+                  <th>Sumber Pembanding</th>
+                  <th class="num">Pembanding (Ton)</th>
+                  <th class="num">Varians (%)</th>
+                </tr>
+              </thead>
+              <tbody id="reconTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div>Pembaruan otomatis bulanan setiap <strong>tanggal 15 pukul 08:00 WIB (09:00 WITA)</strong> via GitHub Actions &bull; Data resmi Kemenhub DJPU (<a href="https://hubud.kemenhub.go.id/lalu-lintas" target="_blank" rel="noopener">hubud.kemenhub.go.id</a>) &amp; BPS Kaltim.</div>
+      <div id="footerUpdated">Update terakhir: —</div>
+    </footer>
+  </div>
+
+  <script>
+    const MONTHS_SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Ags', 'Sep', 'Okt', 'Nov', 'Des'];
+    const AIRPORT_LABELS = {
+      BEJ: 'BEJ — Kalimarau (Berau)',
+      AAP: 'AAP — APT Pranoto (Samarinda)'
+    };
+
+    const state = {
+      activeTab: 'page1',
+      p1Airport: 'BEJ',
+      p1Year: 2025,
+      p1Dir: 'ALL',
+      p2Year: 2025,
+      years: [],
+      fact: [],
+      airports: {},
+      recon: [],
+      events: {}
+    };
+
+    const charts = {};
+
+    // Lightweight RFC-4180 CSV parser (handles quoted commas cleanly)
+    function parseCSV(text) {
+      const rows = [];
+      let row = [];
+      let cell = '';
+      let inQuotes = false;
+      const clean = text.replace(/^\uFEFF/, '');
+      for (let i = 0; i < clean.length; i++) {
+        const ch = clean[i];
+        const next = clean[i + 1];
+        if (inQuotes) {
+          if (ch === '"' && next === '"') { cell += '"'; i++; }
+          else if (ch === '"') { inQuotes = false; }
+          else { cell += ch; }
+        } else {
+          if (ch === '"') { inQuotes = true; }
+          else if (ch === ',') { row.push(cell); cell = ''; }
+          else if (ch === '\r' && next === '\n') { row.push(cell); rows.push(row); row = []; cell = ''; i++; }
+          else if (ch === '\n') { row.push(cell); rows.push(row); row = []; cell = ''; }
+          else { cell += ch; }
+        }
+      }
+      if (cell.length > 0 || row.length > 0) {
+        row.push(cell);
+        rows.push(row);
+      }
+      if (rows.length < 2) return [];
+      const headers = rows[0].map(h => h.trim());
+      return rows.slice(1).filter(r => r.some(v => v.trim() !== '')).map(r => {
+        const obj = {};
+        headers.forEach((h, idx) => { obj[h] = (r[idx] ?? '').trim(); });
+        return obj;
+      });
+    }
+
+    const fmtNum = (val, dec = 1) => {
+      if (val === null || val === undefined || Number.isNaN(val)) return '—';
+      return val.toLocaleString('id-ID', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+    };
+
+    const fmtPct = (val, signed = false) => {
+      if (val === null || val === undefined || Number.isNaN(val)) return '—';
+      const sign = signed && val > 0 ? '+' : '';
+      return sign + fmtNum(val, 1) + '%';
+    };
+
+    // Custom Chart.js plugin: crisp total labels above stacked bars (zero collision with line!)
+    const stackedTotalPlugin = {
+      id: 'stackedTotalLabels',
+      afterDatasetsDraw(chart) {
+        if (!chart.options.plugins?.stackedTotalLabels?.enabled) return;
+        const { ctx } = chart;
+        const isMobile = window.innerWidth <= 680;
+        ctx.save();
+        ctx.font = `700 ${isMobile ? 9 : 11}px Inter, Segoe UI, sans-serif`;
+        ctx.fillStyle = '#0F2942';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'bottom';
+
+        const barSets = chart.data.datasets
+          .map((ds, i) => ({ ds, meta: chart.getDatasetMeta(i) }))
+          .filter(x => x.ds.type !== 'line' && !x.meta.hidden);
+
+        if (!barSets.length) { ctx.restore(); return; }
+
+        const count = chart.data.labels.length;
+        for (let idx = 0; idx < count; idx++) {
+          let sum = 0;
+          let minY = Infinity;
+          let xPos = null;
+          let hasData = false;
+          for (const { ds, meta } of barSets) {
+            const v = ds.data[idx];
+            if (v !== null && v !== undefined && !Number.isNaN(v)) {
+              sum += Number(v);
+              hasData = true;
+              const el = meta.data[idx];
+              if (el) {
+                minY = Math.min(minY, el.y);
+                xPos = el.x;
+              }
+            }
+          }
+          if (hasData && sum > 0 && xPos !== null && Number.isFinite(minY)) {
+            const label = isMobile ? Math.round(sum).toLocaleString('id-ID') : fmtNum(sum, 1);
+            ctx.fillText(label, xPos, minY - 5);
+          }
+        }
+        ctx.restore();
+      }
+    };
+
+    // Custom Chart.js plugin: value labels on clustered vertical columns
+    const clusteredBarLabelsPlugin = {
+      id: 'clusteredBarLabels',
+      afterDatasetsDraw(chart) {
+        if (!chart.options.plugins?.clusteredBarLabels?.enabled) return;
+        const { ctx } = chart;
+        const dec = chart.options.plugins.clusteredBarLabels.decimals ?? 1;
+        const isMobile = window.innerWidth <= 680;
+        ctx.save();
+        ctx.font = `700 ${isMobile ? 9 : 10.5}px Inter, Segoe UI, sans-serif`;
+        ctx.fillStyle = '#0F2942';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'bottom';
+
+        chart.data.datasets.forEach((ds, i) => {
+          const meta = chart.getDatasetMeta(i);
+          if (meta.hidden) return;
+          meta.data.forEach((el, idx) => {
+            const v = ds.data[idx];
+            if (v !== null && v !== undefined && v > 0) {
+              const txt = fmtNum(v, isMobile ? 0 : dec);
+              ctx.fillText(txt, el.x, el.y - 4);
+            }
+          });
+        });
+        ctx.restore();
+      }
+    };
+
+    // Custom Chart.js plugin: horizontal 100% stacked bar percentage labels inside segments
+    const pctBarLabelsPlugin = {
+      id: 'pctBarLabels',
+      afterDatasetsDraw(chart) {
+        if (!chart.options.plugins?.pctBarLabels?.enabled) return;
+        const { ctx } = chart;
+        ctx.save();
+        ctx.font = '700 12px Inter, Segoe UI, sans-serif';
+        ctx.fillStyle = '#FFFFFF';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+
+        chart.data.datasets.forEach((ds, i) => {
+          const meta = chart.getDatasetMeta(i);
+          if (meta.hidden) return;
+          meta.data.forEach((el, idx) => {
+            const v = ds.data[idx];
+            const width = Math.abs(el.x - el.base);
+            if (v >= 8 && width > 42) {
+              ctx.fillText(fmtNum(v, 1) + '%', (el.x + el.base) / 2, el.y);
+            }
+          });
+        });
+        ctx.restore();
+      }
+    };
+
+    Chart.register(stackedTotalPlugin, clusteredBarLabelsPlugin, pctBarLabelsPlugin);
+
+    // Filter helpers matching exact DAX logic
+    function getFilteredFact(airport, year, dir = 'ALL') {
+      return state.fact.filter(r =>
+        r.Airport_Code === airport &&
+        r.Year === year &&
+        (dir === 'ALL' || r.Direction_Code === dir)
+      );
+    }
+
+    function compute3MMovingAvg(airport, year, month, dir = 'ALL') {
+      // Exact equivalent of DATESINPERIOD(Dim_Date[Date], LastPeriodDate, -3, MONTH) crossing year boundaries
+      const currentMonthRows = state.fact.filter(r =>
+        r.Airport_Code === airport && r.Year === year && r.Month === month &&
+        (dir === 'ALL' || r.Direction_Code === dir)
+      );
+      if (currentMonthRows.length === 0) return null;
+
+      let sum = 0;
+      let activeMonths = 0;
+      for (let offset = 0; offset < 3; offset++) {
+        let m = month - offset;
+        let y = year;
+        if (m <= 0) { m += 12; y -= 1; }
+        const rows = state.fact.filter(r =>
+          r.Airport_Code === airport && r.Year === y && r.Month === m &&
+          (dir === 'ALL' || r.Direction_Code === dir)
+        );
+        if (rows.length > 0) {
+          sum += rows.reduce((acc, r) => acc + r.Cargo_Ton, 0);
+          activeMonths += 1;
+        }
+      }
+      return activeMonths > 0 ? sum / activeMonths : null;
+    }
+
+    function renderPills() {
+      // Page 1 Airport pills
+      const apBox = document.getElementById('p1AirportPills');
+      apBox.innerHTML = ['BEJ', 'AAP'].map(code => `
+        <button class="pill-btn ${state.p1Airport === code ? 'active' : ''}" data-ap="${code}">
+          ${code === 'BEJ' ? 'BEJ (Berau)' : 'AAP (Samarinda)'}
+        </button>
+      `).join('');
+      apBox.querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.p1Airport = btn.dataset.ap;
+          renderPills();
+          renderPage1();
+        });
+      });
+
+      // Page 1 Year pills
+      const yrBox1 = document.getElementById('p1YearPills');
+      yrBox1.innerHTML = state.years.map(yr => `
+        <button class="pill-btn ${state.p1Year === yr ? 'active' : ''}" data-yr="${yr}">${yr}</button>
+      `).join('');
+      yrBox1.querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.p1Year = Number(btn.dataset.yr);
+          renderPills();
+          renderPage1();
+        });
+      });
+
+      // Page 1 Direction pills
+      document.querySelectorAll('#p1DirPills button').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.dir === state.p1Dir);
+      });
+
+      // Page 2 Year pills
+      const yrBox2 = document.getElementById('p2YearPills');
+      yrBox2.innerHTML = state.years.map(yr => `
+        <button class="pill-btn ${state.p2Year === yr ? 'active' : ''}" data-yr="${yr}">${yr}</button>
+      `).join('');
+      yrBox2.querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.p2Year = Number(btn.dataset.yr);
+          renderPills();
+          renderPage2();
+        });
+      });
+    }
+
+    function renderPage1() {
+      const ap = state.p1Airport;
+      const yr = state.p1Year;
+      const dir = state.p1Dir;
+
+      const rows = getFilteredFact(ap, yr, dir);
+      const total = rows.reduce((s, r) => s + r.Cargo_Ton, 0);
+      const inbound = rows.filter(r => r.Direction_Code === 'IN').reduce((s, r) => s + r.Cargo_Ton, 0);
+      const outbound = rows.filter(r => r.Direction_Code === 'OUT').reduce((s, r) => s + r.Cargo_Ton, 0);
+
+      const activeMonthsSet = new Set(rows.map(r => r.Month));
+      const activeMonths = activeMonthsSet.size;
+      const avgMo = activeMonths > 0 ? total / activeMonths : 0;
+      const runRate = avgMo * 12;
+
+      // Exact Apples-to-Apples YoY (same active months in prior year!)
+      const pyRows = state.fact.filter(r =>
+        r.Airport_Code === ap &&
+        r.Year === yr - 1 &&
+        activeMonthsSet.has(r.Month) &&
+        (dir === 'ALL' || r.Direction_Code === dir)
+      );
+      const pyTotal = pyRows.reduce((s, r) => s + r.Cargo_Ton, 0);
+      const yoy = pyRows.length > 0 && pyTotal > 0 ? ((total - pyTotal) / pyTotal) * 100 : null;
+
+      // Update KPI cards
+      document.getElementById('kpiTotal').textContent = fmtNum(total, 1);
+      document.getElementById('kpiInbound').textContent = fmtNum(inbound, 1);
+      document.getElementById('kpiOutbound').textContent = fmtNum(outbound, 1);
+      document.getElementById('kpiRunRate').textContent = fmtNum(runRate, 1);
+
+      const yoyEl = document.getElementById('kpiYoy');
+      yoyEl.textContent = fmtPct(yoy, true);
+      yoyEl.className = 'kpi-sub-val' + (yoy === null ? '' : yoy >= 0 ? ' pos' : ' neg');
+      document.getElementById('kpiYoyLabel').textContent =
+        activeMonths < 12 ? `YoY (${activeMonths} bln vs ${yr - 1})` : `Pertumbuhan YoY vs ${yr - 1}`;
+
+      document.getElementById('kpiInPct').textContent = total > 0 ? fmtPct((inbound / total) * 100) : '0,0%';
+      document.getElementById('kpiOutPct').textContent = total > 0 ? fmtPct((outbound / total) * 100) : '0,0%';
+      document.getElementById('kpiAvgMo').textContent = fmtNum(avgMo, 1) + ' t';
+      document.getElementById('kpiAvgLabel').textContent = `Rata-rata (${activeMonths} bln aktif)`;
+
+      document.getElementById('p1MonthlyTitle').textContent =
+        `Tren Kargo Bulanan ${ap} (${yr}) — Masuk vs Keluar & 3M Moving Avg`;
+      document.getElementById('p1YoyTitle').textContent =
+        `Pola Musiman Lintas Tahun ${ap} (${state.years[0]}–${state.years[state.years.length - 1]})`;
+
+      // Build monthly arrays (Jan-Des)
+      const inArr = [];
+      const outArr = [];
+      const maArr = [];
+      const metaMonth = [];
+
+      for (let m = 1; m <= 12; m++) {
+        const mRows = rows.filter(r => r.Month === m);
+        const mIn = mRows.filter(r => r.Direction_Code === 'IN').reduce((s, r) => s + r.Cargo_Ton, 0);
+        const mOut = mRows.filter(r => r.Direction_Code === 'OUT').reduce((s, r) => s + r.Cargo_Ton, 0);
+        const mFl = mRows.reduce((s, r) => s + r.Flights, 0);
+        const mKg = mRows.reduce((s, r) => s + r.Cargo_Kg, 0);
+        const hasMonth = mRows.length > 0;
+
+        inArr.push(hasMonth && (dir === 'ALL' || dir === 'IN') ? Number(mIn.toFixed(1)) : null);
+        outArr.push(hasMonth && (dir === 'ALL' || dir === 'OUT') ? Number(mOut.toFixed(1)) : null);
+        const ma = compute3MMovingAvg(ap, yr, m, dir);
+        maArr.push(ma !== null ? Number(ma.toFixed(1)) : null);
+
+        const dateKey = `${ap}_${yr}-${String(m).padStart(2, '0')}-01`;
+        metaMonth.push({
+          flights: mFl,
+          kgPerFlight: mFl > 0 ? Math.round(mKg / mFl) : 0,
+          event: state.events[dateKey] || null
+        });
+      }
+
+      // Compute clean Y max with 18% headroom for total labels
+      const maxBar = Math.max(
+        ...MONTHS_SHORT.map((_, i) => (inArr[i] || 0) + (outArr[i] || 0)),
+        ...maArr.map(v => v || 0),
+        10
+      );
+      const suggestedMax = Math.ceil((maxBar * 1.18) / 10) * 10;
+
+      // Render Monthly Combo Chart
+      const datasetsP1 = [];
+      if (dir === 'ALL' || dir === 'OUT') {
+        datasetsP1.push({
+          type: 'bar',
+          label: 'Keluar (Outbound)',
+          data: outArr,
+          backgroundColor: '#E08E45',
+          borderRadius: dir === 'OUT' ? 4 : 0,
+          stack: 'cargo',
+          order: 2
+        });
+      }
+      if (dir === 'ALL' || dir === 'IN') {
+        datasetsP1.push({
+          type: 'bar',
+          label: 'Masuk (Inbound)',
+          data: inArr,
+          backgroundColor: '#1B4965',
+          borderRadius: 4,
+          stack: 'cargo',
+          order: 2
+        });
+      }
+      datasetsP1.push({
+        type: 'line',
+        label: '3M Moving Avg (Ton)',
+        data: maArr,
+        borderColor: '#2A9D8F',
+        backgroundColor: '#2A9D8F',
+        borderWidth: 2.5,
+        borderDash: [6, 4],
+        pointRadius: 3.5,
+        pointHoverRadius: 6,
+        tension: 0.25,
+        spanGaps: false,
+        order: 1
+      });
+
+      if (charts.p1Monthly) charts.p1Monthly.destroy();
+      charts.p1Monthly = new Chart(document.getElementById('chartP1Monthly'), {
+        data: { labels: MONTHS_SHORT, datasets: datasetsP1 },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          interaction: { mode: 'index', intersect: false },
+          plugins: {
+            stackedTotalLabels: { enabled: true },
+            legend: {
+              position: 'top',
+              align: 'start',
+              labels: { boxWidth: 12, usePointStyle: true, padding: 14, font: { size: 11, weight: '600' } }
+            },
+            tooltip: {
+              backgroundColor: '#0F2942',
+              padding: 12,
+              cornerRadius: 8,
+              titleFont: { size: 12, weight: '700' },
+              bodyFont: { size: 11.5 },
+              callbacks: {
+                title: items => `${MONTHS_SHORT[items[0].dataIndex]} ${yr} — ${ap}`,
+                label: ctx => ctx.raw === null ? null : ` ${ctx.dataset.label}: ${fmtNum(ctx.raw, 1)} ton`,
+                afterBody: items => {
+                  const idx = items[0].dataIndex;
+                  const tot = (inArr[idx] || 0) + (outArr[idx] || 0);
+                  const m = metaMonth[idx];
+                  const lines = [];
+                  if (tot > 0 && dir === 'ALL') lines.push(` Total Kargo: ${fmtNum(tot, 1)} ton`);
+                  if (m.flights > 0) lines.push(` Penerbangan: ${m.flights.toLocaleString('id-ID')} (${m.kgPerFlight} kg/flight)`);
+                  if (m.event) lines.push(` Catatan: ${m.event}`);
+                  return lines;
+                }
+              }
+            }
+          },
+          scales: {
+            x: {
+              stacked: true,
+              grid: { display: false },
+              ticks: { color: '#475569', font: { size: 11, weight: '600' } }
+            },
+            y: {
+              stacked: true,
+              beginAtZero: true,
+              suggestedMax,
+              grid: { color: '#E2E8F0', tickBorderDash: [4, 4] },
+              ticks: { color: '#64748B', font: { size: 11 } },
+              title: { display: window.innerWidth > 680, text: 'Volume Kargo (Ton)', color: '#475569', font: { size: 11, weight: '600' } }
+            }
+          }
+        }
+      });
+
+      // Render YoY Seasonality Line Chart (Always ALL years for context — NoFilter from Year!)
+      const paletteByIndex = ['#94A3B8', '#5FA8D3', '#2A9D8F', '#0F2942', '#E08E45'];
+      const yoyDatasets = state.years.map((y, idx) => {
+        const isSelected = y === yr;
+        const color = isSelected ? '#0F2942' : paletteByIndex[idx % paletteByIndex.length];
+        const yData = MONTHS_SHORT.map((_, mIdx) => {
+          const mRows = state.fact.filter(r =>
+            r.Airport_Code === ap && r.Year === y && r.Month === mIdx + 1 &&
+            (dir === 'ALL' || r.Direction_Code === dir)
+          );
+          if (!mRows.length) return null;
+          return Number(mRows.reduce((s, r) => s + r.Cargo_Ton, 0).toFixed(1));
+        });
+        return {
+          label: String(y),
+          data: yData,
+          borderColor: color,
+          backgroundColor: color,
+          borderWidth: isSelected ? 3.5 : 2,
+          pointRadius: isSelected ? 4 : 2.5,
+          pointHoverRadius: 6,
+          tension: 0.3,
+          spanGaps: false
+        };
+      });
+
+      if (charts.p1Yoy) charts.p1Yoy.destroy();
+      charts.p1Yoy = new Chart(document.getElementById('chartP1Yoy'), {
+        type: 'line',
+        data: { labels: MONTHS_SHORT, datasets: yoyDatasets },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          interaction: { mode: 'index', intersect: false },
+          plugins: {
+            legend: {
+              position: 'top',
+              align: 'start',
+              labels: { boxWidth: 12, usePointStyle: true, padding: 12, font: { size: 11, weight: '600' } }
+            },
+            tooltip: {
+              backgroundColor: '#0F2942',
+              padding: 11,
+              cornerRadius: 8,
+              callbacks: {
+                label: ctx => ctx.raw === null ? null : ` ${ctx.dataset.label}: ${fmtNum(ctx.raw, 1)} ton`
+              }
+            }
+          },
+          scales: {
+            x: {
+              grid: { display: false },
+              ticks: { color: '#475569', font: { size: 11, weight: '600' } }
+            },
+            y: {
+              beginAtZero: true,
+              grid: { color: '#E2E8F0' },
+              ticks: { color: '#64748B', font: { size: 11 } }
+            }
+          }
+        }
+      });
+    }
+
+    function renderPage2() {
+      const yr = state.p2Year;
+
+      const bejRows = getFilteredFact('BEJ', yr);
+      const aapRows = getFilteredFact('AAP', yr);
+      const bejTot = bejRows.reduce((s, r) => s + r.Cargo_Ton, 0);
+      const aapTot = aapRows.reduce((s, r) => s + r.Cargo_Ton, 0);
+      const bejMonths = new Set(bejRows.map(r => r.Month)).size;
+      const aapMonths = new Set(aapRows.map(r => r.Month)).size;
+      const bejRun = bejMonths ? (bejTot / bejMonths) * 12 : 0;
+      const aapRun = aapMonths ? (aapTot / aapMonths) * 12 : 0;
+
+      const bejSqm = state.airports.BEJ?.Terminal_Cargo_Sqm || 592;
+      const aapSqm = state.airports.AAP?.Terminal_Cargo_Sqm || 1148;
+
+      document.getElementById('p2ScaleRatio').textContent = bejTot > 0 ? fmtNum(aapTot / bejTot, 2) + 'x' : '—';
+      document.getElementById('p2BejUtil').textContent = fmtNum(bejRun / bejSqm, 2);
+      document.getElementById('p2AapUtil').textContent = fmtNum(aapRun / aapSqm, 2);
+      document.getElementById('p2MixTitle').textContent = `Struktur Arah Kargo Tahun ${yr} (% Masuk vs % Keluar)`;
+
+      // Chart 1: Multi-year BEJ vs AAP Annual Volume (unfiltered by year slicer)
+      const bejAnnual = state.years.map(y => Number(getFilteredFact('BEJ', y).reduce((s, r) => s + r.Cargo_Ton, 0).toFixed(1)));
+      const aapAnnual = state.years.map(y => Number(getFilteredFact('AAP', y).reduce((s, r) => s + r.Cargo_Ton, 0).toFixed(1)));
+      const maxAnnual = Math.max(...bejAnnual, ...aapAnnual, 100);
+
+      if (charts.p2Annual) charts.p2Annual.destroy();
+      charts.p2Annual = new Chart(document.getElementById('chartP2Annual'), {
+        type: 'bar',
+        data: {
+          labels: state.years.map(String),
+          datasets: [
+            { label: 'BEJ (Berau)', data: bejAnnual, backgroundColor: '#1B4965', borderRadius: 5 },
+            { label: 'AAP (Samarinda)', data: aapAnnual, backgroundColor: '#2A9D8F', borderRadius: 5 }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            clusteredBarLabels: { enabled: true, decimals: 1 },
+            legend: { position: 'top', align: 'start', labels: { usePointStyle: true, font: { size: 11, weight: '600' } } },
+            tooltip: {
+              backgroundColor: '#0F2942',
+              callbacks: { label: ctx => ` ${ctx.dataset.label}: ${fmtNum(ctx.raw, 1)} ton` }
+            }
+          },
+          scales: {
+            x: { grid: { display: false }, ticks: { color: '#334155', font: { size: 12, weight: '700' } } },
+            y: { beginAtZero: true, suggestedMax: Math.ceil((maxAnnual * 1.18) / 500) * 500, grid: { color: '#E2E8F0' } }
+          }
+        }
+      });
+
+      // Chart 2: 100% Stacked Horizontal Bar (Inbound vs Outbound Share for selected Year)
+      const bejInPct = bejTot > 0 ? (bejRows.filter(r => r.Direction_Code === 'IN').reduce((s, r) => s + r.Cargo_Ton, 0) / bejTot) * 100 : 0;
+      const aapInPct = aapTot > 0 ? (aapRows.filter(r => r.Direction_Code === 'IN').reduce((s, r) => s + r.Cargo_Ton, 0) / aapTot) * 100 : 0;
+
+      if (charts.p2Mix) charts.p2Mix.destroy();
+      charts.p2Mix = new Chart(document.getElementById('chartP2Mix'), {
+        type: 'bar',
+        data: {
+          labels: ['Bandara Kalimarau (BEJ)', 'Bandara APT Pranoto (AAP)'],
+          datasets: [
+            {
+              label: 'Masuk (Inbound)',
+              data: [Number(bejInPct.toFixed(1)), Number(aapInPct.toFixed(1))],
+              backgroundColor: '#1B4965',
+              borderRadius: 5,
+              barThickness: 48
+            },
+            {
+              label: 'Keluar (Outbound)',
+              data: [Number((100 - bejInPct).toFixed(1)), Number((100 - aapInPct).toFixed(1))],
+              backgroundColor: '#E08E45',
+              borderRadius: 5,
+              barThickness: 48
+            }
+          ]
+        },
+        options: {
+          indexAxis: 'y',
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            pctBarLabels: { enabled: true },
+            legend: { position: 'top', align: 'start', labels: { usePointStyle: true, font: { size: 11, weight: '600' } } },
+            tooltip: {
+              backgroundColor: '#0F2942',
+              callbacks: { label: ctx => ` ${ctx.dataset.label}: ${fmtNum(ctx.raw, 1)}%` }
+            }
+          },
+          scales: {
+            x: { stacked: true, max: 100, grid: { color: '#E2E8F0' }, ticks: { callback: v => v + '%' } },
+            y: { stacked: true, grid: { display: false }, ticks: { color: '#0F2942', font: { size: 11.5, weight: '600' } } }
+          }
+        }
+      });
+
+      // Chart 3: Cargo per Flight (kg/flight) multi-year
+      const kgPerFl = (ap, y) => {
+        const rs = getFilteredFact(ap, y);
+        const fl = rs.reduce((s, r) => s + r.Flights, 0);
+        const kg = rs.reduce((s, r) => s + r.Cargo_Kg, 0);
+        return fl > 0 ? Math.round(kg / fl) : 0;
+      };
+      const bejKgFl = state.years.map(y => kgPerFl('BEJ', y));
+      const aapKgFl = state.years.map(y => kgPerFl('AAP', y));
+      const maxKgFl = Math.max(...bejKgFl, ...aapKgFl, 100);
+
+      if (charts.p2Flight) charts.p2Flight.destroy();
+      charts.p2Flight = new Chart(document.getElementById('chartP2Flight'), {
+        type: 'bar',
+        data: {
+          labels: state.years.map(String),
+          datasets: [
+            { label: 'BEJ (kg/flight)', data: bejKgFl, backgroundColor: '#1B4965', borderRadius: 5 },
+            { label: 'AAP (kg/flight)', data: aapKgFl, backgroundColor: '#2A9D8F', borderRadius: 5 }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            clusteredBarLabels: { enabled: true, decimals: 0 },
+            legend: { position: 'top', align: 'start', labels: { usePointStyle: true, font: { size: 11, weight: '600' } } },
+            tooltip: {
+              backgroundColor: '#0F2942',
+              callbacks: { label: ctx => ` ${ctx.dataset.label}: ${ctx.raw.toLocaleString('id-ID')} kg/flight` }
+            }
+          },
+          scales: {
+            x: { grid: { display: false }, ticks: { color: '#334155', font: { size: 12, weight: '700' } } },
+            y: { beginAtZero: true, suggestedMax: Math.ceil((maxKgFl * 1.18) / 100) * 100, grid: { color: '#E2E8F0' } }
+          }
+        }
+      });
+
+      // Table: Cross-Source Reconciliation Audit
+      const tbody = document.getElementById('reconTableBody');
+      tbody.innerHTML = state.recon.map(r => {
+        const dj = r.DJPU_Total_Ton !== '' ? fmtNum(Number(r.DJPU_Total_Ton), 1) : '—';
+        const ref = r.Reference_Total_Ton !== '' ? fmtNum(Number(r.Reference_Total_Ton), 1) : '—';
+        const vp = r.Variance_Pct !== '' ? fmtPct(Number(r.Variance_Pct), true) : '—';
+        return `
+          <tr>
+            <td><span class="tag-airport tag-${r.Airport_Code}">${r.Airport_Code}</span></td>
+            <td><strong>${r.Year}</strong></td>
+            <td class="num"><strong>${dj}</strong></td>
+            <td>${r.Reference_Source_Name}</td>
+            <td class="num">${ref}</td>
+            <td class="num"><span class="var-pill">${vp}</span></td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    async function init() {
+      // Wire tabs
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.activeTab = btn.dataset.tab;
+          document.querySelectorAll('.tab-btn').forEach(b => {
+            const on = b.dataset.tab === state.activeTab;
+            b.classList.toggle('active', on);
+            b.setAttribute('aria-selected', on ? 'true' : 'false');
+          });
+          document.getElementById('page1').style.display = state.activeTab === 'page1' ? 'block' : 'none';
+          document.getElementById('page2').style.display = state.activeTab === 'page2' ? 'block' : 'none';
+          if (state.activeTab === 'page1') renderPage1();
+          else renderPage2();
+        });
+      });
+
+      // Wire Direction pills
+      document.querySelectorAll('#p1DirPills button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.p1Dir = btn.dataset.dir;
+          renderPills();
+          renderPage1();
+        });
+      });
+
+      try {
+        const cacheBust = `?v=${new Date().toISOString().slice(0, 10)}`;
+        const [factRes, apRes, reconRes, evRes] = await Promise.all([
+          fetch(`./data/curated/fact_cargo_monthly_golden.csv${cacheBust}`),
+          fetch(`./data/curated/dim_airport.csv${cacheBust}`),
+          fetch(`./data/curated/reconciliation_annual_audit.csv${cacheBust}`),
+          fetch(`./data/curated/dim_event_annotations.csv${cacheBust}`)
+        ]);
+        if (!factRes.ok) throw new Error(`Gagal memuat fact_cargo_monthly_golden.csv (HTTP ${factRes.status})`);
+
+        const [factText, apText, reconText, evText] = await Promise.all([
+          factRes.text(), apRes.text(), reconRes.text(), evRes.text()
+        ]);
+
+        state.fact = parseCSV(factText).map(r => ({
+          ...r,
+          Year: Number(r.Year),
+          Month: Number(r.Month),
+          Cargo_Kg: Number(r.Cargo_Kg),
+          Cargo_Ton: Number(r.Cargo_Ton),
+          Flights: Number(r.Flights),
+          Passengers: Number(r.Passengers)
+        }));
+
+        parseCSV(apText).forEach(a => {
+          state.airports[a.Airport_Code] = {
+            ...a,
+            Terminal_Cargo_Sqm: Number(a.Terminal_Cargo_Sqm)
+          };
+        });
+
+        state.recon = parseCSV(reconText);
+
+        parseCSV(evText).forEach(e => {
+          state.events[`${e.Airport_Code}_${e.Date}`] = e.Event_Title;
+        });
+
+        state.years = [...new Set(state.fact.map(r => r.Year))].sort((a, b) => a - b);
+
+        // Default to latest full 12-month year (e.g. 2025 while 2026 has 11 months)
+        const fullYears = state.years.filter(y => new Set(state.fact.filter(r => r.Airport_Code === 'BEJ' && r.Year === y).map(r => r.Month)).size === 12);
+        const defaultYear = fullYears.length ? fullYears[fullYears.length - 1] : state.years[state.years.length - 1];
+        state.p1Year = defaultYear;
+        state.p2Year = defaultYear;
+
+        const periods = [...new Set(state.fact.map(r => r.Period))].sort();
+        const latestFetched = state.fact[state.fact.length - 1]?.Fetched_At_UTC || '';
+        document.getElementById('metaCoverage').textContent = `Live: ${periods[0]} s.d. ${periods[periods.length - 1]}`;
+        document.getElementById('footerUpdated').textContent = latestFetched
+          ? `Sinkronisasi data terakhir: ${latestFetched.replace('T', ' ').replace('+00:00', ' UTC')}`
+          : '';
+
+        document.getElementById('loadingBox').style.display = 'none';
+        document.getElementById('page1').style.display = 'block';
+
+        renderPills();
+        renderPage1();
+      } catch (err) {
+        const box = document.getElementById('loadingBox');
+        box.className = 'status-banner error';
+        box.textContent = `Gagal memuat dataset live: ${err.message}. Pastikan dibuka melalui URL GitHub Pages (https://willnath30.github.io/BEU-AAP-Dashboard/).`;
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
