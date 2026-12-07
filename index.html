@@ -1423,17 +1423,25 @@
       });
 
       try {
-        const cacheBust = `?v=${new Date().toISOString().slice(0, 10)}`;
-        const [factRes, apRes, reconRes, evRes] = await Promise.all([
-          fetch(`./data/curated/fact_cargo_monthly_golden.csv${cacheBust}`),
-          fetch(`./data/curated/dim_airport.csv${cacheBust}`),
-          fetch(`./data/curated/reconciliation_annual_audit.csv${cacheBust}`),
-          fetch(`./data/curated/dim_event_annotations.csv${cacheBust}`)
-        ]);
-        if (!factRes.ok) throw new Error(`Gagal memuat fact_cargo_monthly_golden.csv (HTTP ${factRes.status})`);
+        const cacheBust = `?v=${Date.now()}`;
+        const RAW_BASE = 'https://raw.githubusercontent.com/willnath30/BEU-AAP-Dashboard/main/data/curated/';
+        const LOCAL_BASE = './data/curated/';
+
+        async function fetchCsvLive(filename) {
+          try {
+            const r = await fetch(`${RAW_BASE}${filename}${cacheBust}`, { cache: 'no-store' });
+            if (r.ok) return await r.text();
+          } catch (_) { /* fallback to local Pages bundle */ }
+          const rLocal = await fetch(`${LOCAL_BASE}${filename}${cacheBust}`, { cache: 'no-store' });
+          if (!rLocal.ok) throw new Error(`Gagal memuat ${filename} (HTTP ${rLocal.status})`);
+          return await rLocal.text();
+        }
 
         const [factText, apText, reconText, evText] = await Promise.all([
-          factRes.text(), apRes.text(), reconRes.text(), evRes.text()
+          fetchCsvLive('fact_cargo_monthly_golden.csv'),
+          fetchCsvLive('dim_airport.csv'),
+          fetchCsvLive('reconciliation_annual_audit.csv'),
+          fetchCsvLive('dim_event_annotations.csv')
         ]);
 
         state.fact = parseCSV(factText).map(r => ({
