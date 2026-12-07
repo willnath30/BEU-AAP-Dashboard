@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "berau_KPI"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e745400b-352d-46c0-bcbf-bae441da2e79"
+  }
+}

@@ -1,0 +1,23 @@
+# Proteksi kerahasiaan dokumen Feasibility Study klien (tidak ikut terunggah ke GitHub)
+Tren kargo Berau kelayakan usaha.md
+Tren kargo Berau kelayakan usaha.docx
+*.docx
+docs/01_kebutuhan_bisnis_dan_audit_source_of_truth.md
+
+# File Power BI lokal, arsip lama, cache .pbip, Google Drive desktop.ini & cache Python
+*.pbix
+*.pbit
+desktop.ini
+**/desktop.ini
+powerbi/archive_old/
+**/.pbi/cache.abf
+**/.pbi/localSettings.json
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.tmp
+~$*.xlsx
+.DS_Store
+Thumbs.db

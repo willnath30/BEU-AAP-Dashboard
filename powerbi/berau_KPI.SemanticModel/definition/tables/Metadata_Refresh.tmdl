@@ -1,0 +1,33 @@
+table Metadata_Refresh
+	lineageTag: a0e7a6e5-8f4e-47d9-8066-f95d392a047f
+
+	column Key
+		dataType: string
+		lineageTag: b7bc051b-928f-4a7c-a5b2-3217eea2fb0d
+		summarizeBy: none
+		sourceColumn: Key
+
+		annotation SummarizationSetBy = Automatic
+
+	column Value
+		dataType: string
+		lineageTag: 5c9b0baf-259c-48a7-a33a-3e98345e851c
+		summarizeBy: none
+		sourceColumn: Value
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Metadata_Refresh = m
+		mode: import
+		source =
+				let
+				    SheetData = stg_Workbook{[Item="Metadata_Refresh", Kind="Sheet"]}[Data],
+				    #"Promoted Headers" = Table.PromoteHeaders(SheetData, [PromoteAllScalars=true]),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Promoted Headers",{{"Key", type text}, {"Value", type text}})
+				in
+				    #"Changed Type1"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

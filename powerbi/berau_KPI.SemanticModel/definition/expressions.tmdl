@@ -1,0 +1,15 @@
+expression stg_Workbook =
+		let
+		    Workbook = Excel.Workbook(
+		        Web.Contents("https://raw.githubusercontent.com/willnath30/BEU-AAP-Dashboard/main/data/curated/berau_cargo_powerbi_dataset.xlsx"),
+		        null,
+		        true
+		    )
+		in
+		    Workbook
+	lineageTag: 4e1ba741-4e46-4c5b-99ad-af549b678fb0
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

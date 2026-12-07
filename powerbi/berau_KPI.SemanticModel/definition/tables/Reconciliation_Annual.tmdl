@@ -1,0 +1,148 @@
+table Reconciliation_Annual
+	lineageTag: 6cf830ee-85dd-4ab7-aab5-aa7c710098e2
+
+	column Airport_Code
+		dataType: string
+		lineageTag: 8c083ec0-a034-4589-b9bf-8bf658b8aa76
+		summarizeBy: none
+		sourceColumn: Airport_Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 1aa5ada5-7d76-438c-b76b-4a390615d9d2
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column DJPU_Months
+		dataType: int64
+		formatString: 0
+		lineageTag: 400bc200-50f1-4536-bff6-837e3bf93b89
+		summarizeBy: sum
+		sourceColumn: DJPU_Months
+
+		annotation SummarizationSetBy = Automatic
+
+	column DJPU_Inbound_Ton
+		dataType: double
+		lineageTag: 6ee8b9b2-24c2-4dfd-ba02-d85ec9078a3f
+		summarizeBy: sum
+		sourceColumn: DJPU_Inbound_Ton
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column DJPU_Outbound_Ton
+		dataType: double
+		lineageTag: d76f46c4-9955-4727-a7ea-33a4adc2797e
+		summarizeBy: sum
+		sourceColumn: DJPU_Outbound_Ton
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column DJPU_Total_Ton
+		dataType: double
+		formatString: #,0.0
+		lineageTag: 397bddc1-ad62-415c-b29b-67d8f222809b
+		summarizeBy: none
+		sourceColumn: DJPU_Total_Ton
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column DJPU_Flights
+		dataType: int64
+		formatString: 0
+		lineageTag: 71060fee-f254-4d3b-a8ac-c15f3c837cd6
+		summarizeBy: sum
+		sourceColumn: DJPU_Flights
+
+		annotation SummarizationSetBy = Automatic
+
+	column DJPU_Passengers
+		dataType: int64
+		formatString: 0
+		lineageTag: d561e949-9dfe-4d22-8ccd-15f1f563dc66
+		summarizeBy: sum
+		sourceColumn: DJPU_Passengers
+
+		annotation SummarizationSetBy = Automatic
+
+	column Reference_Source_ID
+		dataType: string
+		lineageTag: 1ecc8835-025e-42a9-852f-8ed9322fdaa7
+		summarizeBy: none
+		sourceColumn: Reference_Source_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Reference_Source_Name
+		dataType: string
+		lineageTag: acb37eda-4270-4256-b378-92dadfb30195
+		summarizeBy: none
+		sourceColumn: Reference_Source_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Reference_Total_Ton
+		dataType: double
+		formatString: #,0.0
+		lineageTag: 1de7f525-7c2b-49f2-a725-e326e9d75581
+		summarizeBy: none
+		sourceColumn: Reference_Total_Ton
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Variance_Ton_Ref_Minus_DJPU
+		dataType: double
+		lineageTag: 299b1f74-d3ac-43e2-8bec-3c4712847231
+		summarizeBy: sum
+		sourceColumn: Variance_Ton_Ref_Minus_DJPU
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Variance_Pct
+		dataType: double
+		formatString: +0.00;-0.00;0.00
+		lineageTag: aec41e27-ea4f-4178-9bb2-61120cab6e79
+		summarizeBy: none
+		sourceColumn: Variance_Pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Reconciliation_Note
+		dataType: string
+		lineageTag: 2fdce4e3-ae3c-49e8-925f-69b984c59d36
+		summarizeBy: none
+		sourceColumn: Reconciliation_Note
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Reconciliation_Annual = m
+		mode: import
+		source =
+				let
+				    SheetData = stg_Workbook{[Item="Reconciliation_Annual", Kind="Sheet"]}[Data],
+				    #"Promoted Headers" = Table.PromoteHeaders(SheetData, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Airport_Code", type text}, {"Year", Int64.Type}, {"DJPU_Months", Int64.Type}, {"DJPU_Inbound_Ton", type number}, {"DJPU_Outbound_Ton", type number}, {"DJPU_Total_Ton", type number}, {"DJPU_Flights", Int64.Type}, {"DJPU_Passengers", Int64.Type}, {"Reference_Source_ID", type text}, {"Reference_Source_Name", type text}, {"Reference_Total_Ton", type number}, {"Variance_Ton_Ref_Minus_DJPU", type number}, {"Variance_Pct", type number}, {"Reconciliation_Note", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

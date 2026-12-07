@@ -1,0 +1,214 @@
+table _Measures
+	lineageTag: 9f3c1a2e-7b4d-4e8a-9c12-100000000001
+
+	measure 'Total Cargo (Ton)' = SUM ( Fact_Cargo_Monthly[Cargo_Ton] )
+		formatString: #,0.0
+		displayFolder: 01. Core Cargo & Ops
+		lineageTag: 9f3c1a2e-7b4d-4e8a-9c12-100000000002
+
+	measure 'Cargo Inbound (Ton)' =
+			CALCULATE (
+				[Total Cargo (Ton)],
+				Fact_Cargo_Monthly[Direction_Code] = "IN"
+			)
+		formatString: #,0.0
+		displayFolder: 01. Core Cargo & Ops
+		lineageTag: 9f3c1a2e-7b4d-4e8a-9c12-100000000003
+
+	measure 'Cargo Outbound (Ton)' =
+			CALCULATE (
+				[Total Cargo (Ton)],
+				Fact_Cargo_Monthly[Direction_Code] = "OUT"
+			)
+		formatString: #,0.0
+		displayFolder: 01. Core Cargo & Ops
+		lineageTag: 9f3c1a2e-7b4d-4e8a-9c12-100000000004
+
+	measure 'Inbound Share %' = DIVIDE ( [Cargo Inbound (Ton)], [Total Cargo (Ton)], 0 )
+		formatString: 0.0%
+		displayFolder: 01. Core Cargo & Ops
+		lineageTag: 9f3c1a2e-7b4d-4e8a-9c12-100000000005
+
+	measure 'Outbound Share %' = DIVIDE ( [Cargo Outbound (Ton)], [Total Cargo (Ton)], 0 )
+		formatString: 0.0%
+		displayFolder: 01. Core Cargo & Ops
+		lineageTag: 9f3c1a2e-7b4d-4e8a-9c12-100000000006
+
+	measure 'Active Months Count' = DISTINCTCOUNT ( Fact_Cargo_Monthly[Period] )
+		formatString: #,0
+		displayFolder: 01. Core Cargo & Ops
+		lineageTag: 9f3c1a2e-7b4d-4e8a-9c12-100000000007
+
+	measure 'Avg Monthly Cargo (Ton)' = DIVIDE ( [Total Cargo (Ton)], [Active Months Count], 0 )
+		formatString: #,0.0
+		displayFolder: 01. Core Cargo & Ops
+		lineageTag: 9f3c1a2e-7b4d-4e8a-9c12-100000000008
+
+	measure 'Annualized Run-Rate (Ton)' = [Avg Monthly Cargo (Ton)] * 12
+		formatString: #,0.0
+		displayFolder: 01. Core Cargo & Ops
+		lineageTag: 9f3c1a2e-7b4d-4e8a-9c12-100000000009
+
+	measure 'Total Flights' = SUM ( Fact_Cargo_Monthly[Flights] )
+		formatString: #,0
+		displayFolder: 01. Core Cargo & Ops
+		lineageTag: 9f3c1a2e-7b4d-4e8a-9c12-100000000010
+
+	measure 'Total Passengers' = SUM ( Fact_Cargo_Monthly[Passengers] )
+		formatString: #,0
+		displayFolder: 01. Core Cargo & Ops
+		lineageTag: 9f3c1a2e-7b4d-4e8a-9c12-100000000011
+
+	measure 'Cargo per Flight (kg)' = DIVIDE ( SUM ( Fact_Cargo_Monthly[Cargo_Kg] ), [Total Flights], 0 )
+		formatString: #,0
+		displayFolder: 01. Core Cargo & Ops
+		lineageTag: 9f3c1a2e-7b4d-4e8a-9c12-100000000012
+
+	measure 'Terminal Utilization (Ton/Sqm/Yr)' =
+			DIVIDE (
+				[Annualized Run-Rate (Ton)],
+				MAX ( Dim_Airport[Terminal_Cargo_Sqm] ),
+				0
+			)
+		formatString: 0.00
+		displayFolder: 01. Core Cargo & Ops
+		lineageTag: 9f3c1a2e-7b4d-4e8a-9c12-100000000013
+
+	measure 'Cargo PY (Ton)' =
+			VAR MinFactDate = MIN ( Fact_Cargo_Monthly[Date] )
+			VAR MaxFactDate = MAX ( Fact_Cargo_Monthly[Date] )
+			RETURN
+				IF (
+					NOT ISBLANK ( MaxFactDate ),
+					CALCULATE (
+						[Total Cargo (Ton)],
+						SAMEPERIODLASTYEAR (
+							DATESBETWEEN ( Dim_Date[Date], MinFactDate, MaxFactDate )
+						)
+					)
+				)
+		formatString: #,0.0
+		displayFolder: 02. Time Intelligence
+		lineageTag: 9f3c1a2e-7b4d-4e8a-9c12-100000000014
+
+	measure 'Cargo YoY Growth %' =
+			VAR CurrentVal = [Total Cargo (Ton)]
+			VAR PriorVal = [Cargo PY (Ton)]
+			RETURN
+				IF (
+					NOT ISBLANK ( PriorVal ) && PriorVal > 0,
+					DIVIDE ( CurrentVal - PriorVal, PriorVal ),
+					BLANK ()
+				)
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 02. Time Intelligence
+		lineageTag: 9f3c1a2e-7b4d-4e8a-9c12-100000000015
+
+	measure 'Cargo 3M Moving Avg (Ton)' =
+			VAR LastPeriodDate = MAX ( Fact_Cargo_Monthly[Date] )
+			VAR Window3M =
+				DATESINPERIOD ( Dim_Date[Date], LastPeriodDate, -3, MONTH )
+			VAR Sum3M =
+				CALCULATE ( [Total Cargo (Ton)], Window3M )
+			VAR Months3M =
+				CALCULATE ( DISTINCTCOUNT ( Fact_Cargo_Monthly[Period] ), Window3M )
+			RETURN
+				IF ( NOT ISBLANK ( [Total Cargo (Ton)] ), DIVIDE ( Sum3M, Months3M ) )
+		formatString: #,0.0
+		displayFolder: 02. Time Intelligence
+		lineageTag: 9f3c1a2e-7b4d-4e8a-9c12-100000000016
+
+	measure 'BEP Reference Annual (Ton)' = SELECTEDVALUE ( Dim_Airport[BEP_Lean_Ton_Yr] )
+		formatString: #,0
+		displayFolder: 03. Feasibility & Benchmark
+		lineageTag: 9f3c1a2e-7b4d-4e8a-9c12-100000000017
+
+	measure 'BEP Reference Monthly (Ton)' = SELECTEDVALUE ( Dim_Airport[BEP_Lean_Ton_Mo] )
+		formatString: #,0.0
+		displayFolder: 03. Feasibility & Benchmark
+		lineageTag: 9f3c1a2e-7b4d-4e8a-9c12-100000000018
+
+	measure 'Gap vs BEP Annual (Ton)' =
+			VAR BEP = [BEP Reference Annual (Ton)]
+			RETURN
+				IF (
+					NOT ISBLANK ( BEP ),
+					[Annualized Run-Rate (Ton)] - BEP,
+					BLANK ()
+				)
+		formatString: +#,0.0;-#,0.0;0.0
+		displayFolder: 03. Feasibility & Benchmark
+		lineageTag: 9f3c1a2e-7b4d-4e8a-9c12-100000000019
+
+	measure 'Feasibility Status Label' =
+			VAR Vol = [Annualized Run-Rate (Ton)]
+			VAR BEP = [BEP Reference Annual (Ton)]
+			RETURN
+				IF (
+					ISBLANK ( BEP ),
+					"Benchmark (AAP)",
+					SWITCH (
+						TRUE (),
+						ISBLANK ( Vol ), "Tidak Ada Data",
+						Vol >= 1200, "LAYAK (Di Atas Base Case)",
+						Vol >= BEP, "MARGINAL (Di Atas BEP)",
+						"DI BAWAH BEP (< 1.037 t)"
+					)
+				)
+		displayFolder: 03. Feasibility & Benchmark
+		lineageTag: 9f3c1a2e-7b4d-4e8a-9c12-100000000020
+
+	measure 'AAP vs BEJ Scale Ratio' =
+			VAR VolAAP = CALCULATE ( [Total Cargo (Ton)], Dim_Airport[Airport_Code] = "AAP" )
+			VAR VolBEJ = CALCULATE ( [Total Cargo (Ton)], Dim_Airport[Airport_Code] = "BEJ" )
+			RETURN
+				DIVIDE ( VolAAP, VolBEJ )
+		formatString: 0.00\x
+		displayFolder: 03. Feasibility & Benchmark
+		lineageTag: 9f3c1a2e-7b4d-4e8a-9c12-100000000021
+
+	measure 'Gap BEP Color' =
+			VAR Gap = [Gap vs BEP Annual (Ton)]
+			RETURN
+				IF ( ISBLANK ( Gap ), "#64748B", IF ( Gap >= 0, "#1E8E5A", "#C0392B" ) )
+		displayFolder: 03. Feasibility & Benchmark
+		lineageTag: 9f3c1a2e-7b4d-4e8a-9c12-100000000022
+
+	measure 'Latest Event Note' = COALESCE ( FIRSTNONBLANK ( Dim_Events[Event_Title], 1 ), "-" )
+		displayFolder: 03. Feasibility & Benchmark
+		lineageTag: 9f3c1a2e-7b4d-4e8a-9c12-100000000023
+
+	measure 'BEJ Utilization (Ton/Sqm/Yr)' =
+			CALCULATE (
+				[Terminal Utilization (Ton/Sqm/Yr)],
+				Dim_Airport[Airport_Code] = "BEJ"
+			)
+		formatString: 0.00
+		displayFolder: 03. Feasibility & Benchmark
+		lineageTag: 9f3c1a2e-7b4d-4e8a-9c12-100000000025
+
+	measure 'AAP Utilization (Ton/Sqm/Yr)' =
+			CALCULATE (
+				[Terminal Utilization (Ton/Sqm/Yr)],
+				Dim_Airport[Airport_Code] = "AAP"
+			)
+		formatString: 0.00
+		displayFolder: 03. Feasibility & Benchmark
+		lineageTag: 9f3c1a2e-7b4d-4e8a-9c12-100000000026
+
+	column Placeholder
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 9f3c1a2e-7b4d-4e8a-9c12-100000000024
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Placeholder]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = calculated
+		mode: import
+		source = ROW ( "Placeholder", 0 )
+
+	annotation PBI_Id = 9f3c1a2e7b4d4e8a9c12100000000099

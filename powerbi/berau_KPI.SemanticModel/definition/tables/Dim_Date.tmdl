@@ -1,0 +1,123 @@
+table Dim_Date
+	lineageTag: 55b2a02b-71d5-4f7c-88a5-d110e90f28bd
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: Long Date
+		lineageTag: 5aa918d6-4f23-4954-9c79-05029074c128
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 018386ec-c7f6-4df2-9568-7c68cae11d7b
+		summarizeBy: sum
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quarter
+		dataType: int64
+		formatString: 0
+		lineageTag: 239a1c00-64b0-43b4-b07c-55c7011dba56
+		summarizeBy: sum
+		sourceColumn: Quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quarter_Label
+		dataType: string
+		lineageTag: 2610afb6-688e-4034-ae65-10589f5b65fb
+		summarizeBy: none
+		sourceColumn: Quarter_Label
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month_Number
+		dataType: int64
+		formatString: 0
+		lineageTag: 4fcbefb3-a917-491b-8cb3-91f74acb8483
+		summarizeBy: sum
+		sourceColumn: Month_Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month_Name_ID
+		dataType: string
+		lineageTag: 8dc0b2fb-40f5-4fb8-bbcd-6fbab628c625
+		summarizeBy: none
+		sourceColumn: Month_Name_ID
+		sortByColumn: Month_Number
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month_Short_ID
+		dataType: string
+		lineageTag: 1f97b522-fc09-484f-bd77-a56df8bf35b7
+		summarizeBy: none
+		sourceColumn: Month_Short_ID
+		sortByColumn: Month_Number
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year_Month
+		dataType: string
+		lineageTag: 6242a64d-6145-4616-ac51-02ce0f34a270
+		summarizeBy: none
+		sourceColumn: Year_Month
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year_Month_Label
+		dataType: string
+		lineageTag: dcbb871b-f33a-4eb1-a8d2-2467f286d9c2
+		summarizeBy: none
+		sourceColumn: Year_Month_Label
+		sortByColumn: Year_Month_Sort
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year_Month_Sort
+		dataType: int64
+		formatString: 0
+		lineageTag: 39000165-31c6-4020-9542-9ae3e043ec42
+		summarizeBy: sum
+		sourceColumn: Year_Month_Sort
+
+		annotation SummarizationSetBy = Automatic
+
+	column Season_Tag
+		dataType: string
+		lineageTag: a3f8a2a2-9dd6-4fd5-aedc-e245ebff4380
+		summarizeBy: none
+		sourceColumn: Season_Tag
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Date = m
+		mode: import
+		source =
+				let
+				    SheetData = stg_Workbook{[Item="Dim_Date", Kind="Sheet"]}[Data],
+				    PromotedHeaders = Table.PromoteHeaders(SheetData, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(PromotedHeaders,{{"Date", type date}, {"Year", Int64.Type}, {"Quarter", Int64.Type}, {"Month_Number", Int64.Type}, {"Year_Month_Sort", Int64.Type}, {"Year_Month", type text}, {"Year_Month_Label", type text}, {"Month_Name_ID", type text}, {"Month_Short_ID", type text}, {"Quarter_Label", type text}, {"Season_Tag", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

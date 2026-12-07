@@ -1,0 +1,68 @@
+table Dim_Events
+	lineageTag: 327f30c7-f5c0-4cb2-9702-8fe24d9904d2
+
+	column Date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 3f6dd5c7-bd49-42f4-8303-a6e9ed55de68
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Airport_Code
+		dataType: string
+		lineageTag: ee3a7799-d0ac-4282-b098-20902f50612b
+		summarizeBy: none
+		sourceColumn: Airport_Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column Event_Category
+		dataType: string
+		lineageTag: d38e25ed-3ce7-4d21-b031-4e3ff3e2d02d
+		summarizeBy: none
+		sourceColumn: Event_Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column Event_Title
+		dataType: string
+		lineageTag: 22d75368-9ded-4e7a-921a-54f51a2f81ea
+		summarizeBy: none
+		sourceColumn: Event_Title
+
+		annotation SummarizationSetBy = Automatic
+
+	column Impact_Summary
+		dataType: string
+		lineageTag: d2ca4b49-8a59-44d8-b0c8-780a09f1574c
+		summarizeBy: none
+		sourceColumn: Impact_Summary
+
+		annotation SummarizationSetBy = Automatic
+
+	column Source_Ref
+		dataType: string
+		lineageTag: c1a61973-722c-46d2-bdbb-fec58fc08eb7
+		summarizeBy: none
+		sourceColumn: Source_Ref
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Events = m
+		mode: import
+		source =
+				let
+				    SheetData = stg_Workbook{[Item="Dim_Events", Kind="Sheet"]}[Data],
+				    PromotedHeaders = Table.PromoteHeaders(SheetData, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(PromotedHeaders,{{"Date", type date}, {"Airport_Code", type text}, {"Event_Category", type text}, {"Event_Title", type text}, {"Impact_Summary", type text}, {"Source_Ref", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

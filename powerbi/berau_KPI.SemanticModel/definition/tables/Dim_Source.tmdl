@@ -1,0 +1,90 @@
+table Dim_Source
+	lineageTag: 7c926819-ca6d-4379-b372-47e06c974839
+
+	column Source_ID
+		dataType: string
+		lineageTag: dd566f62-3fec-4d75-8c3c-1ad2bb3671f8
+		summarizeBy: none
+		sourceColumn: Source_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Source_Name
+		dataType: string
+		lineageTag: 7ba627b4-b66d-4345-ac41-91296a0f62ba
+		summarizeBy: none
+		sourceColumn: Source_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Institution
+		dataType: string
+		lineageTag: 032a7c74-6ec9-43fd-a036-87e5fd2f9b89
+		summarizeBy: none
+		sourceColumn: Institution
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tier
+		dataType: string
+		lineageTag: 096d3be9-6cd5-4ab7-8afd-adc74b940973
+		summarizeBy: none
+		sourceColumn: Tier
+
+		annotation SummarizationSetBy = Automatic
+
+	column Precedence_Rank
+		dataType: int64
+		formatString: 0
+		lineageTag: 41b11ba1-5b93-47cc-8ed6-c24e0b0c8731
+		summarizeBy: none
+		sourceColumn: Precedence_Rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column Granularity
+		dataType: string
+		lineageTag: ecdb2c4d-b088-4a77-8217-caddfea0d613
+		summarizeBy: none
+		sourceColumn: Granularity
+
+		annotation SummarizationSetBy = Automatic
+
+	column Update_Cadence
+		dataType: string
+		lineageTag: 435ba466-d5bf-404e-86c4-8acd24133be4
+		summarizeBy: none
+		sourceColumn: Update_Cadence
+
+		annotation SummarizationSetBy = Automatic
+
+	column Portal_URL
+		dataType: string
+		lineageTag: 587e826f-5408-4a82-83b5-ca4e5b848c2a
+		summarizeBy: none
+		sourceColumn: Portal_URL
+
+		annotation SummarizationSetBy = Automatic
+
+	column Notes
+		dataType: string
+		lineageTag: a5406d3e-0911-4313-9ff4-654e306df99c
+		summarizeBy: none
+		sourceColumn: Notes
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Source = m
+		mode: import
+		source =
+				let
+				    SheetData = stg_Workbook{[Item="Dim_Source", Kind="Sheet"]}[Data],
+				    PromotedHeaders = Table.PromoteHeaders(SheetData, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(PromotedHeaders,{{"Source_ID", type text}, {"Source_Name", type text}, {"Institution", type text}, {"Tier", type text}, {"Precedence_Rank", Int64.Type}, {"Granularity", type text}, {"Update_Cadence", type text}, {"Portal_URL", type text}, {"Notes", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

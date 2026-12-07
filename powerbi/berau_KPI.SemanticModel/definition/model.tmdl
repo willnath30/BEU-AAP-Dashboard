@@ -1,0 +1,29 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-ID
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["Dim_Airport","Dim_Date","Dim_Events","Dim_Source","Fact_Cargo_Monthly","Metadata_Refresh","Reconciliation_Annual","stg_Workbook"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table _Measures
+ref table Dim_Airport
+ref table Dim_Date
+ref table DateTableTemplate_174b100f-4500-4c13-89f9-cbbf5c7d5855
+ref table Dim_Events
+ref table Dim_Source
+ref table Fact_Cargo_Monthly
+ref table LocalDateTable_77f01193-b3d5-4c67-83e1-eaba2fc82c64
+ref table LocalDateTable_c31e43f7-7fa9-4069-b8c7-eaec8f7d4203
+ref table Metadata_Refresh
+ref table Reconciliation_Annual
+
+ref cultureInfo en-US
+

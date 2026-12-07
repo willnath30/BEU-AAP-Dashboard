@@ -1,0 +1,145 @@
+table Dim_Airport
+	lineageTag: a36f5254-1566-4288-b78b-02748bc811a6
+
+	column Airport_Code
+		dataType: string
+		lineageTag: 5ca274e9-33ab-4ecc-be2f-c02c511a59ad
+		summarizeBy: none
+		sourceColumn: Airport_Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column ICAO_Code
+		dataType: string
+		lineageTag: 17a6ab96-ecc1-4094-a831-17ea1b7a48c6
+		summarizeBy: none
+		sourceColumn: ICAO_Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column Airport_Name
+		dataType: string
+		lineageTag: d8664d25-9d7f-4fe2-bb9f-de1687942588
+		summarizeBy: none
+		sourceColumn: Airport_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column City_Regency
+		dataType: string
+		lineageTag: 0dc02767-27a8-4db8-b360-b3272420c2ce
+		summarizeBy: none
+		sourceColumn: City_Regency
+
+		annotation SummarizationSetBy = Automatic
+
+	column Province
+		dataType: string
+		lineageTag: f1c0b9aa-205d-409f-b8e1-ccb079d8019d
+		summarizeBy: none
+		sourceColumn: Province
+
+		annotation SummarizationSetBy = Automatic
+
+	column Role_In_Study
+		dataType: string
+		lineageTag: 4579b224-385a-455c-9c74-a8f8002aee24
+		summarizeBy: none
+		sourceColumn: Role_In_Study
+
+		annotation SummarizationSetBy = Automatic
+
+	column Terminal_Cargo_Sqm
+		dataType: int64
+		formatString: 0
+		lineageTag: a652950c-2b8d-4043-a61d-d166c73e62c2
+		summarizeBy: sum
+		sourceColumn: Terminal_Cargo_Sqm
+
+		annotation SummarizationSetBy = Automatic
+
+	column Design_Capacity_Ton_Yr
+		dataType: int64
+		formatString: 0
+		lineageTag: e9e215e5-f51c-4c11-9d70-cab40df50de2
+		summarizeBy: sum
+		sourceColumn: Design_Capacity_Ton_Yr
+
+		annotation SummarizationSetBy = Automatic
+
+	column Current_Operator
+		dataType: string
+		lineageTag: e8e5b4e3-f439-4a57-97f8-aa8db68940a2
+		summarizeBy: none
+		sourceColumn: Current_Operator
+
+		annotation SummarizationSetBy = Automatic
+
+	column BLU_Zone
+		dataType: string
+		lineageTag: 86da442a-8523-454d-a22c-9c0095b5a9bb
+		summarizeBy: none
+		sourceColumn: BLU_Zone
+
+		annotation SummarizationSetBy = Automatic
+
+	column BEP_Lean_Ton_Yr
+		dataType: int64
+		formatString: 0
+		lineageTag: 33e4695e-0c32-4de8-ad90-2d1b42b016b9
+		summarizeBy: sum
+		sourceColumn: BEP_Lean_Ton_Yr
+
+		annotation SummarizationSetBy = Automatic
+
+	column BEP_Lean_Ton_Mo
+		dataType: double
+		lineageTag: 71e7f3e4-3edc-4c57-a847-ea30547fe1d0
+		summarizeBy: sum
+		sourceColumn: BEP_Lean_Ton_Mo
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Base_Case_Ton_Yr
+		dataType: int64
+		formatString: 0
+		lineageTag: 864a6b60-b021-4a01-abf7-2923b1e5cf26
+		summarizeBy: sum
+		sourceColumn: Base_Case_Ton_Yr
+
+		annotation SummarizationSetBy = Automatic
+
+	column Optimistic_Ton_Yr
+		dataType: int64
+		formatString: 0
+		lineageTag: d5e151ab-f01d-4497-8ebe-0485128bbcee
+		summarizeBy: sum
+		sourceColumn: Optimistic_Ton_Yr
+
+		annotation SummarizationSetBy = Automatic
+
+	column Pessimistic_Ton_Yr
+		dataType: int64
+		formatString: 0
+		lineageTag: 4e9f4da9-71e3-4d06-96d2-6b4cd52f6778
+		summarizeBy: sum
+		sourceColumn: Pessimistic_Ton_Yr
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Airport = m
+		mode: import
+		source =
+				let
+				    SheetData = stg_Workbook{[Item="Dim_Airport", Kind="Sheet"]}[Data],
+				    PromotedHeaders = Table.PromoteHeaders(SheetData, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(PromotedHeaders,{{"Airport_Code", type text}, {"ICAO_Code", type text}, {"Airport_Name", type text}, {"City_Regency", type text}, {"Province", type text}, {"Role_In_Study", type text}, {"Terminal_Cargo_Sqm", Int64.Type}, {"Design_Capacity_Ton_Yr", Int64.Type}, {"Current_Operator", type text}, {"BLU_Zone", type text}, {"BEP_Lean_Ton_Yr", Int64.Type}, {"BEP_Lean_Ton_Mo", type number}, {"Base_Case_Ton_Yr", Int64.Type}, {"Optimistic_Ton_Yr", Int64.Type}, {"Pessimistic_Ton_Yr", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,160 @@
+{
+  "generated_at_utc": "2026-12-07T03:33:00+00:00",
+  "airports": [
+    "AAP",
+    "BEJ"
+  ],
+  "total_monthly_records": 96,
+  "baselines_2024_2025": {
+    "AAP": {
+      "median_flights_total": 592.5,
+      "median_baggage_per_pax_kg": 7.404176198622942
+    },
+    "BEJ": {
+      "median_flights_total": 445.0,
+      "median_baggage_per_pax_kg": 6.586614758006316
+    }
+  },
+  "severity_counts": {
+    "OK": 84,
+    "AUDIT_ALERT": 8,
+    "REVIEW_NOTE": 4
+  },
+  "flagged_records": [
+    {
+      "airport_code": "AAP",
+      "period": "2026-09",
+      "source_id": "DJPU_LIVE",
+      "cargo_total_ton": 141.903,
+      "flights_total": 272,
+      "passengers_total": 26600,
+      "baggage_per_pax_kg": 6.95,
+      "dq_severity": "AUDIT_ALERT",
+      "dq_notes": "LOW_FLIGHT_COUNT (272 vs median 592)"
+    },
+    {
+      "airport_code": "AAP",
+      "period": "2026-10",
+      "source_id": "DJPU_LIVE",
+      "cargo_total_ton": 191.747,
+      "flights_total": 272,
+      "passengers_total": 26458,
+      "baggage_per_pax_kg": 7.58,
+      "dq_severity": "AUDIT_ALERT",
+      "dq_notes": "LOW_FLIGHT_COUNT (272 vs median 592)"
+    },
+    {
+      "airport_code": "AAP",
+      "period": "2026-12",
+      "source_id": "DJPU_LIVE",
+      "cargo_total_ton": 30.754,
+      "flights_total": 34,
+      "passengers_total": 3101,
+      "baggage_per_pax_kg": 7.12,
+      "dq_severity": "AUDIT_ALERT",
+      "dq_notes": "PARTIAL_CURRENT_MONTH_MTD; LOW_FLIGHT_COUNT (34 vs median 592)"
+    },
+    {
+      "airport_code": "BEJ",
+      "period": "2026-03",
+      "source_id": "DJPU_LIVE",
+      "cargo_total_ton": 79.533,
+      "flights_total": 384,
+      "passengers_total": 45013,
+      "baggage_per_pax_kg": 7.79,
+      "dq_severity": "REVIEW_NOTE",
+      "dq_notes": "CARGO_PAX_DECOUPLING (Cargo -46.4% YoY, Pax +49.2% YoY)"
+    },
+    {
+      "airport_code": "BEJ",
+      "period": "2026-05",
+      "source_id": "DJPU_LIVE",
+      "cargo_total_ton": 62.662,
+      "flights_total": 308,
+      "passengers_total": 34304,
+      "baggage_per_pax_kg": 7.13,
+      "dq_severity": "REVIEW_NOTE",
+      "dq_notes": "CARGO_PAX_DECOUPLING (Cargo -62.3% YoY, Pax +2.6% YoY)"
+    },
+    {
+      "airport_code": "BEJ",
+      "period": "2026-06",
+      "source_id": "DJPU_LIVE",
+      "cargo_total_ton": 47.589,
+      "flights_total": 339,
+      "passengers_total": 39594,
+      "baggage_per_pax_kg": 7.2,
+      "dq_severity": "REVIEW_NOTE",
+      "dq_notes": "CARGO_PAX_DECOUPLING (Cargo -71.8% YoY, Pax -3.3% YoY)"
+    },
+    {
+      "airport_code": "BEJ",
+      "period": "2026-07",
+      "source_id": "DJPU_LIVE",
+      "cargo_total_ton": 58.671,
+      "flights_total": 357,
+      "passengers_total": 39736,
+      "baggage_per_pax_kg": 7.45,
+      "dq_severity": "REVIEW_NOTE",
+      "dq_notes": "CARGO_PAX_DECOUPLING (Cargo -62.2% YoY, Pax -5.7% YoY)"
+    },
+    {
+      "airport_code": "BEJ",
+      "period": "2026-08",
+      "source_id": "DJPU_LIVE",
+      "cargo_total_ton": 40.736,
+      "flights_total": 205,
+      "passengers_total": 24405,
+      "baggage_per_pax_kg": 57.47,
+      "dq_severity": "AUDIT_ALERT",
+      "dq_notes": "LOW_FLIGHT_COUNT (205 vs median 445); BAGGAGE_SPIKE (57.5 kg/pax vs median 6.6)"
+    },
+    {
+      "airport_code": "BEJ",
+      "period": "2026-09",
+      "source_id": "DJPU_LIVE",
+      "cargo_total_ton": 25.95,
+      "flights_total": 156,
+      "passengers_total": 16657,
+      "baggage_per_pax_kg": 6.74,
+      "dq_severity": "AUDIT_ALERT",
+      "dq_notes": "LOW_FLIGHT_COUNT (156 vs median 445)"
+    },
+    {
+      "airport_code": "BEJ",
+      "period": "2026-10",
+      "source_id": "DJPU_LIVE",
+      "cargo_total_ton": 8.657,
+      "flights_total": 40,
+      "passengers_total": 4219,
+      "baggage_per_pax_kg": 7.93,
+      "dq_severity": "AUDIT_ALERT",
+      "dq_notes": "LOW_FLIGHT_COUNT (40 vs median 445)"
+    },
+    {
+      "airport_code": "BEJ",
+      "period": "2026-11",
+      "source_id": "DJPU_LIVE",
+      "cargo_total_ton": 26.56,
+      "flights_total": 125,
+      "passengers_total": 15205,
+      "baggage_per_pax_kg": 6.8,
+      "dq_severity": "AUDIT_ALERT",
+      "dq_notes": "LOW_FLIGHT_COUNT (125 vs median 445)"
+    },
+    {
+      "airport_code": "BEJ",
+      "period": "2026-12",
+      "source_id": "DJPU_LIVE",
+      "cargo_total_ton": 2.056,
+      "flights_total": 6,
+      "passengers_total": 958,
+      "baggage_per_pax_kg": 6.25,
+      "dq_severity": "AUDIT_ALERT",
+      "dq_notes": "PARTIAL_CURRENT_MONTH_MTD; LOW_FLIGHT_COUNT (6 vs median 445)"
+    }
+  ],
+  "override_rows_applied": 0,
+  "current_month_excluded_from_fact": true,
+  "open_current_month": "2026-12"
+}

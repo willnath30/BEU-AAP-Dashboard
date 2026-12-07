@@ -1,0 +1,8 @@
+airport_code,year,source_id,source_name,cargo_inbound_ton,cargo_outbound_ton,cargo_total_ton,flights_total,passengers_total,source_url,notes
+BEJ,2022,BPS_STU_KALTIM,BPS STU Prov. Kalimantan Timur 2022,736.4,303.9,1040.2,,,https://kaltim.bps.go.id/en/publication/2023/09/29/bfb1259014ac72c1a7e9fd9a/statistik-transportasi-udara-provinsi-kalimantan-timur-2022.html,Audited annual BPS; Bongkar=Inbound Muat=Outbound
+BEJ,2023,BPS_STU_KALTIM,BPS STU Prov. Kalimantan Timur 2023,635.2,377.5,1012.7,,,https://kaltim.bps.go.id/en/publication/2024/12/11/2340da9d61b6bc90e94aefd9/air-transportation-statistics-of-kalimantan-timur-province-2023.html,Audited annual BPS; Bongkar=Inbound Muat=Outbound
+BEJ,2023,UPBU_ANNUAL,Laporan Kinerja BLU UPBU Kalimarau 2023,,,1021.464,6053,348361,https://hubud.kemenhub.go.id/upbu/kalimarau/,Dikutip dalam rilis capaian kinerja UPBU Kalimarau 2024
+BEJ,2024,UPBU_ANNUAL,Laporan Kinerja BLU UPBU Kalimarau / STU 2024,,,1416.163,5384,393958,https://hubud.kemenhub.go.id/upbu/kalimarau/,Rentang publikasi 1.411.349 - 1.416.163 kg (101% target)
+BEJ,2025,SATU_DATA_BERAU,Portal Satu Data Kabupaten Berau 2025,,,1761.218,5642,463646,https://data.beraukab.go.id/,Total operasional tahunan Pemkab Berau (+7.2% vs DJPU Domestik)
+AAP,2023,UPBU_ANNUAL,Laporan Kinerja UPBU APT Pranoto 2023,,,3576.0,,,https://aptpairport.id/statistik,Publikasi kinerja tahunan UPBU APT Pranoto Samarinda
+AAP,2024,UPBU_ANNUAL,Laporan Kinerja UPBU APT Pranoto 2024,,,4183.67,,,https://aptpairport.id/statistik,Realisasi kargo 4.183.670 kg (operator terminal Menzies Aviation)

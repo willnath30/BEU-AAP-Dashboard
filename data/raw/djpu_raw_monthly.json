@@ -1,0 +1,3650 @@
+[
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2023,
+    "month": 1,
+    "period": "2023-01",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2023-01",
+    "fetched_at_utc": "2026-12-07T03:32:51+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 279,
+        "berangkat": 279
+      },
+      "passengers": {
+        "datang": 30810,
+        "berangkat": 26864
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 263597,
+        "berangkat": 52971
+      },
+      "baggage_kg": {
+        "datang": 263426,
+        "berangkat": 186130
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2023,
+    "month": 2,
+    "period": "2023-02",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2023-02",
+    "fetched_at_utc": "2026-12-07T03:32:51+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 209,
+        "berangkat": 207
+      },
+      "passengers": {
+        "datang": 22479,
+        "berangkat": 22151
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 212920,
+        "berangkat": 55353
+      },
+      "baggage_kg": {
+        "datang": 183599,
+        "berangkat": 157945
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2023,
+    "month": 3,
+    "period": "2023-03",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2023-03",
+    "fetched_at_utc": "2026-12-07T03:32:51+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 235,
+        "berangkat": 236
+      },
+      "passengers": {
+        "datang": 24375,
+        "berangkat": 24781
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 229584,
+        "berangkat": 51943
+      },
+      "baggage_kg": {
+        "datang": 190769,
+        "berangkat": 159983
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2023,
+    "month": 4,
+    "period": "2023-04",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2023-04",
+    "fetched_at_utc": "2026-12-07T03:32:51+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 299,
+        "berangkat": 299
+      },
+      "passengers": {
+        "datang": 28878,
+        "berangkat": 35962
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 252294,
+        "berangkat": 47135
+      },
+      "baggage_kg": {
+        "datang": 259206,
+        "berangkat": 253520
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2023,
+    "month": 5,
+    "period": "2023-05",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2023-05",
+    "fetched_at_utc": "2026-12-07T03:32:51+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 302,
+        "berangkat": 302
+      },
+      "passengers": {
+        "datang": 38491,
+        "berangkat": 28536
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 282063,
+        "berangkat": 51934
+      },
+      "baggage_kg": {
+        "datang": 313889,
+        "berangkat": 190756
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2023,
+    "month": 6,
+    "period": "2023-06",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2023-06",
+    "fetched_at_utc": "2026-12-07T03:32:51+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 277,
+        "berangkat": 279
+      },
+      "passengers": {
+        "datang": 28726,
+        "berangkat": 30954
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 281003,
+        "berangkat": 48490
+      },
+      "baggage_kg": {
+        "datang": 224829,
+        "berangkat": 210600
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2023,
+    "month": 7,
+    "period": "2023-07",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2023-07",
+    "fetched_at_utc": "2026-12-07T03:32:51+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 330,
+        "berangkat": 332
+      },
+      "passengers": {
+        "datang": 42170,
+        "berangkat": 33490
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 288472,
+        "berangkat": 48350
+      },
+      "baggage_kg": {
+        "datang": 375509,
+        "berangkat": 235304
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2023,
+    "month": 8,
+    "period": "2023-08",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2023-08",
+    "fetched_at_utc": "2026-12-07T03:32:51+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 287,
+        "berangkat": 287
+      },
+      "passengers": {
+        "datang": 30432,
+        "berangkat": 30404
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 284874,
+        "berangkat": 48636
+      },
+      "baggage_kg": {
+        "datang": 231502,
+        "berangkat": 195652
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2023,
+    "month": 9,
+    "period": "2023-09",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2023-09",
+    "fetched_at_utc": "2026-12-07T03:32:52+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 280,
+        "berangkat": 276
+      },
+      "passengers": {
+        "datang": 28775,
+        "berangkat": 27667
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 1
+      },
+      "cargo_kg": {
+        "datang": 216111,
+        "berangkat": 46117
+      },
+      "baggage_kg": {
+        "datang": 228151,
+        "berangkat": 179963
+      },
+      "mail_kg": {
+        "datang": 10,
+        "berangkat": 4
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2023,
+    "month": 10,
+    "period": "2023-10",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2023-10",
+    "fetched_at_utc": "2026-12-07T03:32:52+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 289,
+        "berangkat": 281
+      },
+      "passengers": {
+        "datang": 32060,
+        "berangkat": 28467
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 197364,
+        "berangkat": 40587
+      },
+      "baggage_kg": {
+        "datang": 260667,
+        "berangkat": 170360
+      },
+      "mail_kg": {
+        "datang": 7,
+        "berangkat": 2
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2023,
+    "month": 11,
+    "period": "2023-11",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2023-11",
+    "fetched_at_utc": "2026-12-07T03:32:52+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 301,
+        "berangkat": 297
+      },
+      "passengers": {
+        "datang": 34614,
+        "berangkat": 30627
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 203091,
+        "berangkat": 46036
+      },
+      "baggage_kg": {
+        "datang": 272616,
+        "berangkat": 185463
+      },
+      "mail_kg": {
+        "datang": 2,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2023,
+    "month": 12,
+    "period": "2023-12",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2023-12",
+    "fetched_at_utc": "2026-12-07T03:32:52+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 300,
+        "berangkat": 303
+      },
+      "passengers": {
+        "datang": 34632,
+        "berangkat": 37517
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 215377,
+        "berangkat": 43162
+      },
+      "baggage_kg": {
+        "datang": 287314,
+        "berangkat": 254624
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2024,
+    "month": 1,
+    "period": "2024-01",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2024-01",
+    "fetched_at_utc": "2026-12-07T03:32:52+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 307,
+        "berangkat": 307
+      },
+      "passengers": {
+        "datang": 35343,
+        "berangkat": 31640
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 194063,
+        "berangkat": 46283
+      },
+      "baggage_kg": {
+        "datang": 305726,
+        "berangkat": 222057
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2024,
+    "month": 2,
+    "period": "2024-02",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2024-02",
+    "fetched_at_utc": "2026-12-07T03:32:52+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 267,
+        "berangkat": 266
+      },
+      "passengers": {
+        "datang": 27219,
+        "berangkat": 29898
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 181524,
+        "berangkat": 45523
+      },
+      "baggage_kg": {
+        "datang": 220092,
+        "berangkat": 215393
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2024,
+    "month": 3,
+    "period": "2024-03",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2024-03",
+    "fetched_at_utc": "2026-12-07T03:32:52+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 281,
+        "berangkat": 281
+      },
+      "passengers": {
+        "datang": 28386,
+        "berangkat": 31886
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 268335,
+        "berangkat": 44386
+      },
+      "baggage_kg": {
+        "datang": 233785,
+        "berangkat": 212230
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2024,
+    "month": 4,
+    "period": "2024-04",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2024-04",
+    "fetched_at_utc": "2026-12-07T03:32:53+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 336,
+        "berangkat": 336
+      },
+      "passengers": {
+        "datang": 37343,
+        "berangkat": 40583
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 228578,
+        "berangkat": 30309
+      },
+      "baggage_kg": {
+        "datang": 344979,
+        "berangkat": 331087
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2024,
+    "month": 5,
+    "period": "2024-05",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2024-05",
+    "fetched_at_utc": "2026-12-07T03:32:53+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 299,
+        "berangkat": 301
+      },
+      "passengers": {
+        "datang": 37194,
+        "berangkat": 29430
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 269088,
+        "berangkat": 52258
+      },
+      "baggage_kg": {
+        "datang": 305415,
+        "berangkat": 192901
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2024,
+    "month": 6,
+    "period": "2024-06",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2024-06",
+    "fetched_at_utc": "2026-12-07T03:32:53+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 311,
+        "berangkat": 311
+      },
+      "passengers": {
+        "datang": 32338,
+        "berangkat": 36923
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 279246,
+        "berangkat": 39714
+      },
+      "baggage_kg": {
+        "datang": 259399,
+        "berangkat": 258009
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2024,
+    "month": 7,
+    "period": "2024-07",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2024-07",
+    "fetched_at_utc": "2026-12-07T03:32:53+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 356,
+        "berangkat": 356
+      },
+      "passengers": {
+        "datang": 40276,
+        "berangkat": 34068
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 273233,
+        "berangkat": 42594
+      },
+      "baggage_kg": {
+        "datang": 344592,
+        "berangkat": 222336
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2024,
+    "month": 8,
+    "period": "2024-08",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2024-08",
+    "fetched_at_utc": "2026-12-07T03:32:53+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 290,
+        "berangkat": 285
+      },
+      "passengers": {
+        "datang": 27794,
+        "berangkat": 29032
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 236288,
+        "berangkat": 41145
+      },
+      "baggage_kg": {
+        "datang": 205591,
+        "berangkat": 191603
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2024,
+    "month": 9,
+    "period": "2024-09",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2024-09",
+    "fetched_at_utc": "2026-12-07T03:32:53+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 284,
+        "berangkat": 286
+      },
+      "passengers": {
+        "datang": 30027,
+        "berangkat": 30062
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 217442,
+        "berangkat": 38978
+      },
+      "baggage_kg": {
+        "datang": 229662,
+        "berangkat": 201187
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2024,
+    "month": 10,
+    "period": "2024-10",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2024-10",
+    "fetched_at_utc": "2026-12-07T03:32:53+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 291,
+        "berangkat": 293
+      },
+      "passengers": {
+        "datang": 28704,
+        "berangkat": 30602
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 247886,
+        "berangkat": 43560
+      },
+      "baggage_kg": {
+        "datang": 211898,
+        "berangkat": 188475
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2024,
+    "month": 11,
+    "period": "2024-11",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2024-11",
+    "fetched_at_utc": "2026-12-07T03:32:53+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 307,
+        "berangkat": 307
+      },
+      "passengers": {
+        "datang": 33962,
+        "berangkat": 33773
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 300145,
+        "berangkat": 43725
+      },
+      "baggage_kg": {
+        "datang": 260178,
+        "berangkat": 206792
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2024,
+    "month": 12,
+    "period": "2024-12",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2024-12",
+    "fetched_at_utc": "2026-12-07T03:32:53+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 314,
+        "berangkat": 320
+      },
+      "passengers": {
+        "datang": 35402,
+        "berangkat": 38673
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 430515,
+        "berangkat": 42570
+      },
+      "baggage_kg": {
+        "datang": 281612,
+        "berangkat": 267159
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2025,
+    "month": 1,
+    "period": "2025-01",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2025-01",
+    "fetched_at_utc": "2026-12-07T03:32:54+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 276,
+        "berangkat": 277
+      },
+      "passengers": {
+        "datang": 31554,
+        "berangkat": 31036
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 357799,
+        "berangkat": 37627
+      },
+      "baggage_kg": {
+        "datang": 268230,
+        "berangkat": 210413
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2025,
+    "month": 2,
+    "period": "2025-02",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2025-02",
+    "fetched_at_utc": "2026-12-07T03:32:54+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 243,
+        "berangkat": 244
+      },
+      "passengers": {
+        "datang": 27981,
+        "berangkat": 28523
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 298051,
+        "berangkat": 37368
+      },
+      "baggage_kg": {
+        "datang": 227144,
+        "berangkat": 197992
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2025,
+    "month": 3,
+    "period": "2025-03",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2025-03",
+    "fetched_at_utc": "2026-12-07T03:32:54+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 263,
+        "berangkat": 264
+      },
+      "passengers": {
+        "datang": 24073,
+        "berangkat": 31225
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 416621,
+        "berangkat": 39488
+      },
+      "baggage_kg": {
+        "datang": 197972,
+        "berangkat": 227936
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2025,
+    "month": 4,
+    "period": "2025-04",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2025-04",
+    "fetched_at_utc": "2026-12-07T03:32:54+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 281,
+        "berangkat": 281
+      },
+      "passengers": {
+        "datang": 34780,
+        "berangkat": 29783
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 296593,
+        "berangkat": 31119
+      },
+      "baggage_kg": {
+        "datang": 304733,
+        "berangkat": 221467
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2025,
+    "month": 5,
+    "period": "2025-05",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2025-05",
+    "fetched_at_utc": "2026-12-07T03:32:54+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 275,
+        "berangkat": 279
+      },
+      "passengers": {
+        "datang": 27383,
+        "berangkat": 26952
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 288997,
+        "berangkat": 38410
+      },
+      "baggage_kg": {
+        "datang": 205558,
+        "berangkat": 178541
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2025,
+    "month": 6,
+    "period": "2025-06",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2025-06",
+    "fetched_at_utc": "2026-12-07T03:32:54+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 264,
+        "berangkat": 267
+      },
+      "passengers": {
+        "datang": 28158,
+        "berangkat": 30069
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 261656,
+        "berangkat": 34106
+      },
+      "baggage_kg": {
+        "datang": 225039,
+        "berangkat": 205434
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2025,
+    "month": 7,
+    "period": "2025-07",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2025-07",
+    "fetched_at_utc": "2026-12-07T03:32:54+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 302,
+        "berangkat": 303
+      },
+      "passengers": {
+        "datang": 33709,
+        "berangkat": 30506
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 2
+      },
+      "cargo_kg": {
+        "datang": 269941,
+        "berangkat": 38992
+      },
+      "baggage_kg": {
+        "datang": 275923,
+        "berangkat": 208616
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2025,
+    "month": 8,
+    "period": "2025-08",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2025-08",
+    "fetched_at_utc": "2026-12-07T03:32:54+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 319,
+        "berangkat": 317
+      },
+      "passengers": {
+        "datang": 34473,
+        "berangkat": 34725
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 176
+      },
+      "cargo_kg": {
+        "datang": 310622,
+        "berangkat": 38343
+      },
+      "baggage_kg": {
+        "datang": 264898,
+        "berangkat": 230515
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2025,
+    "month": 9,
+    "period": "2025-09",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2025-09",
+    "fetched_at_utc": "2026-12-07T03:32:54+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 293,
+        "berangkat": 292
+      },
+      "passengers": {
+        "datang": 31802,
+        "berangkat": 31766
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 83
+      },
+      "cargo_kg": {
+        "datang": 310976,
+        "berangkat": 36815
+      },
+      "baggage_kg": {
+        "datang": 236099,
+        "berangkat": 208650
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2025,
+    "month": 10,
+    "period": "2025-10",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2025-10",
+    "fetched_at_utc": "2026-12-07T03:32:55+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 356,
+        "berangkat": 355
+      },
+      "passengers": {
+        "datang": 34366,
+        "berangkat": 33535
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 106
+      },
+      "cargo_kg": {
+        "datang": 281827,
+        "berangkat": 33947
+      },
+      "baggage_kg": {
+        "datang": 255905,
+        "berangkat": 205340
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2025,
+    "month": 11,
+    "period": "2025-11",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2025-11",
+    "fetched_at_utc": "2026-12-07T03:32:55+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 349,
+        "berangkat": 346
+      },
+      "passengers": {
+        "datang": 36215,
+        "berangkat": 33788
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 23
+      },
+      "cargo_kg": {
+        "datang": 337477,
+        "berangkat": 35664
+      },
+      "baggage_kg": {
+        "datang": 268258,
+        "berangkat": 208308
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2025,
+    "month": 12,
+    "period": "2025-12",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2025-12",
+    "fetched_at_utc": "2026-12-07T03:32:55+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 364,
+        "berangkat": 362
+      },
+      "passengers": {
+        "datang": 35365,
+        "berangkat": 38057
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 14
+      },
+      "cargo_kg": {
+        "datang": 337716,
+        "berangkat": 39407
+      },
+      "baggage_kg": {
+        "datang": 278671,
+        "berangkat": 260555
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2026,
+    "month": 1,
+    "period": "2026-01",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2026-01",
+    "fetched_at_utc": "2026-12-07T03:32:55+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 325,
+        "berangkat": 325
+      },
+      "passengers": {
+        "datang": 34733,
+        "berangkat": 32085
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 30
+      },
+      "cargo_kg": {
+        "datang": 306960,
+        "berangkat": 32768
+      },
+      "baggage_kg": {
+        "datang": 284793,
+        "berangkat": 216103
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2026,
+    "month": 2,
+    "period": "2026-02",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2026-02",
+    "fetched_at_utc": "2026-12-07T03:32:55+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 295,
+        "berangkat": 296
+      },
+      "passengers": {
+        "datang": 27119,
+        "berangkat": 29035
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 11
+      },
+      "cargo_kg": {
+        "datang": 260595,
+        "berangkat": 32208
+      },
+      "baggage_kg": {
+        "datang": 218113,
+        "berangkat": 197724
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2026,
+    "month": 3,
+    "period": "2026-03",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2026-03",
+    "fetched_at_utc": "2026-12-07T03:32:55+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 337,
+        "berangkat": 339
+      },
+      "passengers": {
+        "datang": 31881,
+        "berangkat": 39256
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 128
+      },
+      "cargo_kg": {
+        "datang": 316882,
+        "berangkat": 35639
+      },
+      "baggage_kg": {
+        "datang": 270419,
+        "berangkat": 297678
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2026,
+    "month": 4,
+    "period": "2026-04",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2026-04",
+    "fetched_at_utc": "2026-12-07T03:32:55+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 310,
+        "berangkat": 310
+      },
+      "passengers": {
+        "datang": 35233,
+        "berangkat": 27300
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 211
+      },
+      "cargo_kg": {
+        "datang": 238747,
+        "berangkat": 39541
+      },
+      "baggage_kg": {
+        "datang": 294205,
+        "berangkat": 186559
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2026,
+    "month": 5,
+    "period": "2026-05",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2026-05",
+    "fetched_at_utc": "2026-12-07T03:32:56+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 280,
+        "berangkat": 280
+      },
+      "passengers": {
+        "datang": 25618,
+        "berangkat": 26318
+      },
+      "passengers_transit": {
+        "datang": 5,
+        "berangkat": 70
+      },
+      "cargo_kg": {
+        "datang": 218288,
+        "berangkat": 37169
+      },
+      "baggage_kg": {
+        "datang": 195785,
+        "berangkat": 179886
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2026,
+    "month": 6,
+    "period": "2026-06",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2026-06",
+    "fetched_at_utc": "2026-12-07T03:32:56+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 326,
+        "berangkat": 326
+      },
+      "passengers": {
+        "datang": 31733,
+        "berangkat": 31558
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 166
+      },
+      "cargo_kg": {
+        "datang": 205361,
+        "berangkat": 45669
+      },
+      "baggage_kg": {
+        "datang": 247466,
+        "berangkat": 218850
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2026,
+    "month": 7,
+    "period": "2026-07",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2026-07",
+    "fetched_at_utc": "2026-12-07T03:32:56+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 329,
+        "berangkat": 329
+      },
+      "passengers": {
+        "datang": 33123,
+        "berangkat": 29949
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 135
+      },
+      "cargo_kg": {
+        "datang": 220725,
+        "berangkat": 45223
+      },
+      "baggage_kg": {
+        "datang": 271486,
+        "berangkat": 206589
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2026,
+    "month": 8,
+    "period": "2026-08",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2026-08",
+    "fetched_at_utc": "2026-12-07T03:32:56+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 196,
+        "berangkat": 197
+      },
+      "passengers": {
+        "datang": 17988,
+        "berangkat": 18047
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 147
+      },
+      "cargo_kg": {
+        "datang": 136557,
+        "berangkat": 24294
+      },
+      "baggage_kg": {
+        "datang": 137521,
+        "berangkat": 126001
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2026,
+    "month": 9,
+    "period": "2026-09",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2026-09",
+    "fetched_at_utc": "2026-12-07T03:32:56+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 136,
+        "berangkat": 136
+      },
+      "passengers": {
+        "datang": 13486,
+        "berangkat": 13114
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 25
+      },
+      "cargo_kg": {
+        "datang": 119984,
+        "berangkat": 21919
+      },
+      "baggage_kg": {
+        "datang": 99011,
+        "berangkat": 85948
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2026,
+    "month": 10,
+    "period": "2026-10",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2026-10",
+    "fetched_at_utc": "2026-12-07T03:32:56+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 137,
+        "berangkat": 135
+      },
+      "passengers": {
+        "datang": 13394,
+        "berangkat": 13064
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 38
+      },
+      "cargo_kg": {
+        "datang": 161756,
+        "berangkat": 29991
+      },
+      "baggage_kg": {
+        "datang": 108120,
+        "berangkat": 92380
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2026,
+    "month": 11,
+    "period": "2026-11",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2026-11",
+    "fetched_at_utc": "2026-12-07T03:32:56+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 236,
+        "berangkat": 236
+      },
+      "passengers": {
+        "datang": 22675,
+        "berangkat": 21509
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 19
+      },
+      "cargo_kg": {
+        "datang": 376523,
+        "berangkat": 32854
+      },
+      "baggage_kg": {
+        "datang": 180731,
+        "berangkat": 148003
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "AAP",
+    "category": "domestik",
+    "year": 2026,
+    "month": 12,
+    "period": "2026-12",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2026-12",
+    "fetched_at_utc": "2026-12-07T03:32:57+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 17,
+        "berangkat": 17
+      },
+      "passengers": {
+        "datang": 1670,
+        "berangkat": 1431
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 27672,
+        "berangkat": 3082
+      },
+      "baggage_kg": {
+        "datang": 12049,
+        "berangkat": 10044
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2023,
+    "month": 1,
+    "period": "2023-01",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2023-01",
+    "fetched_at_utc": "2026-12-07T03:32:43+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 231,
+        "berangkat": 228
+      },
+      "passengers": {
+        "datang": 13039,
+        "berangkat": 11417
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 86879,
+        "berangkat": 31027
+      },
+      "baggage_kg": {
+        "datang": 91892,
+        "berangkat": 65683
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2023,
+    "month": 2,
+    "period": "2023-02",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2023-02",
+    "fetched_at_utc": "2026-12-07T03:32:43+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 209,
+        "berangkat": 208
+      },
+      "passengers": {
+        "datang": 11412,
+        "berangkat": 11537
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 74365,
+        "berangkat": 27943
+      },
+      "baggage_kg": {
+        "datang": 77191,
+        "berangkat": 65290
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2023,
+    "month": 3,
+    "period": "2023-03",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2023-03",
+    "fetched_at_utc": "2026-12-07T03:32:43+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 237,
+        "berangkat": 237
+      },
+      "passengers": {
+        "datang": 13661,
+        "berangkat": 13630
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 54770,
+        "berangkat": 27848
+      },
+      "baggage_kg": {
+        "datang": 83319,
+        "berangkat": 67064
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2023,
+    "month": 4,
+    "period": "2023-04",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2023-04",
+    "fetched_at_utc": "2026-12-07T03:32:43+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 235,
+        "berangkat": 235
+      },
+      "passengers": {
+        "datang": 11038,
+        "berangkat": 14348
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 50652,
+        "berangkat": 26080
+      },
+      "baggage_kg": {
+        "datang": 74657,
+        "berangkat": 89773
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2023,
+    "month": 5,
+    "period": "2023-05",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2023-05",
+    "fetched_at_utc": "2026-12-07T03:32:43+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 283,
+        "berangkat": 284
+      },
+      "passengers": {
+        "datang": 11458,
+        "berangkat": 9710
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 29199,
+        "berangkat": 25218
+      },
+      "baggage_kg": {
+        "datang": 71399,
+        "berangkat": 53431
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2023,
+    "month": 6,
+    "period": "2023-06",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2023-06",
+    "fetched_at_utc": "2026-12-07T03:32:43+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 256,
+        "berangkat": 255
+      },
+      "passengers": {
+        "datang": 12948,
+        "berangkat": 15213
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 49544,
+        "berangkat": 31587
+      },
+      "baggage_kg": {
+        "datang": 81811,
+        "berangkat": 89743
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2023,
+    "month": 7,
+    "period": "2023-07",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2023-07",
+    "fetched_at_utc": "2026-12-07T03:32:44+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 270,
+        "berangkat": 273
+      },
+      "passengers": {
+        "datang": 16882,
+        "berangkat": 13585
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 46099,
+        "berangkat": 29689
+      },
+      "baggage_kg": {
+        "datang": 111357,
+        "berangkat": 74177
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2023,
+    "month": 8,
+    "period": "2023-08",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2023-08",
+    "fetched_at_utc": "2026-12-07T03:32:44+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 256,
+        "berangkat": 256
+      },
+      "passengers": {
+        "datang": 12954,
+        "berangkat": 13562
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 47736,
+        "berangkat": 29586
+      },
+      "baggage_kg": {
+        "datang": 80696,
+        "berangkat": 78563
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2023,
+    "month": 9,
+    "period": "2023-09",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2023-09",
+    "fetched_at_utc": "2026-12-07T03:32:44+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 281,
+        "berangkat": 280
+      },
+      "passengers": {
+        "datang": 14824,
+        "berangkat": 14941
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 46527,
+        "berangkat": 34807
+      },
+      "baggage_kg": {
+        "datang": 105008,
+        "berangkat": 84226
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2023,
+    "month": 10,
+    "period": "2023-10",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2023-10",
+    "fetched_at_utc": "2026-12-07T03:32:44+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 264,
+        "berangkat": 264
+      },
+      "passengers": {
+        "datang": 16916,
+        "berangkat": 16576
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 46478,
+        "berangkat": 35328
+      },
+      "baggage_kg": {
+        "datang": 117858,
+        "berangkat": 86260
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2023,
+    "month": 11,
+    "period": "2023-11",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2023-11",
+    "fetched_at_utc": "2026-12-07T03:32:45+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 261,
+        "berangkat": 261
+      },
+      "passengers": {
+        "datang": 16287,
+        "berangkat": 15678
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 35105,
+        "berangkat": 26784
+      },
+      "baggage_kg": {
+        "datang": 111172,
+        "berangkat": 84756
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2023,
+    "month": 12,
+    "period": "2023-12",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2023-12",
+    "fetched_at_utc": "2026-12-07T03:32:45+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 233,
+        "berangkat": 235
+      },
+      "passengers": {
+        "datang": 15522,
+        "berangkat": 17538
+      },
+      "passengers_transit": {
+        "datang": 6,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 47786,
+        "berangkat": 30484
+      },
+      "baggage_kg": {
+        "datang": 108521,
+        "berangkat": 97501
+      },
+      "mail_kg": {
+        "datang": 2,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2024,
+    "month": 1,
+    "period": "2024-01",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2024-01",
+    "fetched_at_utc": "2026-12-07T03:32:45+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 194,
+        "berangkat": 194
+      },
+      "passengers": {
+        "datang": 13682,
+        "berangkat": 12679
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 2
+      },
+      "cargo_kg": {
+        "datang": 64976,
+        "berangkat": 34391
+      },
+      "baggage_kg": {
+        "datang": 99484,
+        "berangkat": 72540
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2024,
+    "month": 2,
+    "period": "2024-02",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2024-02",
+    "fetched_at_utc": "2026-12-07T03:32:45+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 207,
+        "berangkat": 207
+      },
+      "passengers": {
+        "datang": 13659,
+        "berangkat": 14327
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 4
+      },
+      "cargo_kg": {
+        "datang": 71678,
+        "berangkat": 27734
+      },
+      "baggage_kg": {
+        "datang": 93092,
+        "berangkat": 84754
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2024,
+    "month": 3,
+    "period": "2024-03",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2024-03",
+    "fetched_at_utc": "2026-12-07T03:32:45+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 196,
+        "berangkat": 196
+      },
+      "passengers": {
+        "datang": 13132,
+        "berangkat": 14342
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 1
+      },
+      "cargo_kg": {
+        "datang": 66861,
+        "berangkat": 22048
+      },
+      "baggage_kg": {
+        "datang": 102135,
+        "berangkat": 85042
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2024,
+    "month": 4,
+    "period": "2024-04",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2024-04",
+    "fetched_at_utc": "2026-12-07T03:32:45+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 212,
+        "berangkat": 212
+      },
+      "passengers": {
+        "datang": 14746,
+        "berangkat": 17107
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 60733,
+        "berangkat": 17097
+      },
+      "baggage_kg": {
+        "datang": 112356,
+        "berangkat": 114287
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2024,
+    "month": 5,
+    "period": "2024-05",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2024-05",
+    "fetched_at_utc": "2026-12-07T03:32:45+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 223,
+        "berangkat": 223
+      },
+      "passengers": {
+        "datang": 19277,
+        "berangkat": 14403
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 95187,
+        "berangkat": 23690
+      },
+      "baggage_kg": {
+        "datang": 134506,
+        "berangkat": 81370
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2024,
+    "month": 6,
+    "period": "2024-06",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2024-06",
+    "fetched_at_utc": "2026-12-07T03:32:46+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 223,
+        "berangkat": 223
+      },
+      "passengers": {
+        "datang": 16359,
+        "berangkat": 18804
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 3
+      },
+      "cargo_kg": {
+        "datang": 87333,
+        "berangkat": 18268
+      },
+      "baggage_kg": {
+        "datang": 118258,
+        "berangkat": 113203
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2024,
+    "month": 7,
+    "period": "2024-07",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2024-07",
+    "fetched_at_utc": "2026-12-07T03:32:46+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 271,
+        "berangkat": 271
+      },
+      "passengers": {
+        "datang": 22717,
+        "berangkat": 17974
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 4
+      },
+      "cargo_kg": {
+        "datang": 105429,
+        "berangkat": 16406
+      },
+      "baggage_kg": {
+        "datang": 170525,
+        "berangkat": 97953
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2024,
+    "month": 8,
+    "period": "2024-08",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2024-08",
+    "fetched_at_utc": "2026-12-07T03:32:46+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 219,
+        "berangkat": 217
+      },
+      "passengers": {
+        "datang": 15936,
+        "berangkat": 16650
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 5
+      },
+      "cargo_kg": {
+        "datang": 118232,
+        "berangkat": 19295
+      },
+      "baggage_kg": {
+        "datang": 113341,
+        "berangkat": 101424
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2024,
+    "month": 9,
+    "period": "2024-09",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2024-09",
+    "fetched_at_utc": "2026-12-07T03:32:46+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 225,
+        "berangkat": 219
+      },
+      "passengers": {
+        "datang": 17134,
+        "berangkat": 16538
+      },
+      "passengers_transit": {
+        "datang": 1,
+        "berangkat": 6
+      },
+      "cargo_kg": {
+        "datang": 106060,
+        "berangkat": 19302
+      },
+      "baggage_kg": {
+        "datang": 121875,
+        "berangkat": 90524
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2024,
+    "month": 10,
+    "period": "2024-10",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2024-10",
+    "fetched_at_utc": "2026-12-07T03:32:46+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 248,
+        "berangkat": 239
+      },
+      "passengers": {
+        "datang": 19496,
+        "berangkat": 18734
+      },
+      "passengers_transit": {
+        "datang": 9,
+        "berangkat": 38
+      },
+      "cargo_kg": {
+        "datang": 116582,
+        "berangkat": 21065
+      },
+      "baggage_kg": {
+        "datang": 143654,
+        "berangkat": 101168
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2024,
+    "month": 11,
+    "period": "2024-11",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2024-11",
+    "fetched_at_utc": "2026-12-07T03:32:47+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 230,
+        "berangkat": 233
+      },
+      "passengers": {
+        "datang": 18336,
+        "berangkat": 17531
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 126101,
+        "berangkat": 21034
+      },
+      "baggage_kg": {
+        "datang": 145080,
+        "berangkat": 90051
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2024,
+    "month": 12,
+    "period": "2024-12",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2024-12",
+    "fetched_at_utc": "2026-12-07T03:32:47+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 249,
+        "berangkat": 250
+      },
+      "passengers": {
+        "datang": 18708,
+        "berangkat": 21489
+      },
+      "passengers_transit": {
+        "datang": 162,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 140892,
+        "berangkat": 21947
+      },
+      "baggage_kg": {
+        "datang": 135039,
+        "berangkat": 124651
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2025,
+    "month": 1,
+    "period": "2025-01",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2025-01",
+    "fetched_at_utc": "2026-12-07T03:32:47+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 226,
+        "berangkat": 225
+      },
+      "passengers": {
+        "datang": 17084,
+        "berangkat": 16132
+      },
+      "passengers_transit": {
+        "datang": 3,
+        "berangkat": 1
+      },
+      "cargo_kg": {
+        "datang": 107909,
+        "berangkat": 36525
+      },
+      "baggage_kg": {
+        "datang": 127202,
+        "berangkat": 89396
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2025,
+    "month": 2,
+    "period": "2025-02",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2025-02",
+    "fetched_at_utc": "2026-12-07T03:32:47+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 185,
+        "berangkat": 187
+      },
+      "passengers": {
+        "datang": 14292,
+        "berangkat": 14731
+      },
+      "passengers_transit": {
+        "datang": 2172,
+        "berangkat": 9
+      },
+      "cargo_kg": {
+        "datang": 92597,
+        "berangkat": 31023
+      },
+      "baggage_kg": {
+        "datang": 108056,
+        "berangkat": 85514
+      },
+      "mail_kg": {
+        "datang": 1,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2025,
+    "month": 3,
+    "period": "2025-03",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2025-03",
+    "fetched_at_utc": "2026-12-07T03:32:47+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 200,
+        "berangkat": 200
+      },
+      "passengers": {
+        "datang": 11855,
+        "berangkat": 18305
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 290
+      },
+      "cargo_kg": {
+        "datang": 114379,
+        "berangkat": 34066
+      },
+      "baggage_kg": {
+        "datang": 90151,
+        "berangkat": 118885
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 2
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2025,
+    "month": 4,
+    "period": "2025-04",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2025-04",
+    "fetched_at_utc": "2026-12-07T03:32:48+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 252,
+        "berangkat": 252
+      },
+      "passengers": {
+        "datang": 23282,
+        "berangkat": 17639
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 10
+      },
+      "cargo_kg": {
+        "datang": 98503,
+        "berangkat": 18834
+      },
+      "baggage_kg": {
+        "datang": 185821,
+        "berangkat": 119297
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2025,
+    "month": 5,
+    "period": "2025-05",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2025-05",
+    "fetched_at_utc": "2026-12-07T03:32:48+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 232,
+        "berangkat": 232
+      },
+      "passengers": {
+        "datang": 17405,
+        "berangkat": 16015
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 20
+      },
+      "cargo_kg": {
+        "datang": 142893,
+        "berangkat": 23146
+      },
+      "baggage_kg": {
+        "datang": 129946,
+        "berangkat": 103931
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2025,
+    "month": 6,
+    "period": "2025-06",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2025-06",
+    "fetched_at_utc": "2026-12-07T03:32:48+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 225,
+        "berangkat": 225
+      },
+      "passengers": {
+        "datang": 19809,
+        "berangkat": 21137
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 6
+      },
+      "cargo_kg": {
+        "datang": 155773,
+        "berangkat": 12846
+      },
+      "baggage_kg": {
+        "datang": 166141,
+        "berangkat": 145329
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2025,
+    "month": 7,
+    "period": "2025-07",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2025-07",
+    "fetched_at_utc": "2026-12-07T03:32:48+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 243,
+        "berangkat": 242
+      },
+      "passengers": {
+        "datang": 22931,
+        "berangkat": 19220
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 12
+      },
+      "cargo_kg": {
+        "datang": 139883,
+        "berangkat": 15354
+      },
+      "baggage_kg": {
+        "datang": 191951,
+        "berangkat": 123696
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2025,
+    "month": 8,
+    "period": "2025-08",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2025-08",
+    "fetched_at_utc": "2026-12-07T03:32:48+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 216,
+        "berangkat": 216
+      },
+      "passengers": {
+        "datang": 17846,
+        "berangkat": 18600
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 10
+      },
+      "cargo_kg": {
+        "datang": 126698,
+        "berangkat": 14196
+      },
+      "baggage_kg": {
+        "datang": 130686,
+        "berangkat": 117630
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2025,
+    "month": 9,
+    "period": "2025-09",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2025-09",
+    "fetched_at_utc": "2026-12-07T03:32:48+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 214,
+        "berangkat": 214
+      },
+      "passengers": {
+        "datang": 17352,
+        "berangkat": 17626
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 191
+      },
+      "cargo_kg": {
+        "datang": 93720,
+        "berangkat": 14858
+      },
+      "baggage_kg": {
+        "datang": 119307,
+        "berangkat": 102959
+      },
+      "mail_kg": {
+        "datang": 1,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2025,
+    "month": 10,
+    "period": "2025-10",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2025-10",
+    "fetched_at_utc": "2026-12-07T03:32:49+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 254,
+        "berangkat": 254
+      },
+      "passengers": {
+        "datang": 20676,
+        "berangkat": 19867
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 9
+      },
+      "cargo_kg": {
+        "datang": 112787,
+        "berangkat": 17742
+      },
+      "baggage_kg": {
+        "datang": 150206,
+        "berangkat": 116574
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2025,
+    "month": 11,
+    "period": "2025-11",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2025-11",
+    "fetched_at_utc": "2026-12-07T03:32:49+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 213,
+        "berangkat": 212
+      },
+      "passengers": {
+        "datang": 21777,
+        "berangkat": 21261
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 8
+      },
+      "cargo_kg": {
+        "datang": 90518,
+        "berangkat": 18291
+      },
+      "baggage_kg": {
+        "datang": 156642,
+        "berangkat": 116317
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2025,
+    "month": 12,
+    "period": "2025-12",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2025-12",
+    "fetched_at_utc": "2026-12-07T03:32:49+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 216,
+        "berangkat": 215
+      },
+      "passengers": {
+        "datang": 23018,
+        "berangkat": 25921
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 219
+      },
+      "cargo_kg": {
+        "datang": 90479,
+        "berangkat": 40258
+      },
+      "baggage_kg": {
+        "datang": 166747,
+        "berangkat": 156160
+      },
+      "mail_kg": {
+        "datang": 2,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2026,
+    "month": 1,
+    "period": "2026-01",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2026-01",
+    "fetched_at_utc": "2026-12-07T03:32:49+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 199,
+        "berangkat": 197
+      },
+      "passengers": {
+        "datang": 22545,
+        "berangkat": 20544
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 138
+      },
+      "cargo_kg": {
+        "datang": 47679,
+        "berangkat": 34443
+      },
+      "baggage_kg": {
+        "datang": 168384,
+        "berangkat": 123005
+      },
+      "mail_kg": {
+        "datang": 909,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2026,
+    "month": 2,
+    "period": "2026-02",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2026-02",
+    "fetched_at_utc": "2026-12-07T03:32:49+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 154,
+        "berangkat": 155
+      },
+      "passengers": {
+        "datang": 16043,
+        "berangkat": 17345
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 184
+      },
+      "cargo_kg": {
+        "datang": 44112,
+        "berangkat": 33373
+      },
+      "baggage_kg": {
+        "datang": 120640,
+        "berangkat": 105500
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 36
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2026,
+    "month": 3,
+    "period": "2026-03",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2026-03",
+    "fetched_at_utc": "2026-12-07T03:32:49+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 192,
+        "berangkat": 192
+      },
+      "passengers": {
+        "datang": 19021,
+        "berangkat": 25992
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 112
+      },
+      "cargo_kg": {
+        "datang": 51289,
+        "berangkat": 28244
+      },
+      "baggage_kg": {
+        "datang": 166490,
+        "berangkat": 183957
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2026,
+    "month": 4,
+    "period": "2026-04",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2026-04",
+    "fetched_at_utc": "2026-12-07T03:32:49+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 173,
+        "berangkat": 173
+      },
+      "passengers": {
+        "datang": 23750,
+        "berangkat": 16750
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 22
+      },
+      "cargo_kg": {
+        "datang": 46750,
+        "berangkat": 24951
+      },
+      "baggage_kg": {
+        "datang": 196946,
+        "berangkat": 116059
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 1
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2026,
+    "month": 5,
+    "period": "2026-05",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2026-05",
+    "fetched_at_utc": "2026-12-07T03:32:50+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 154,
+        "berangkat": 154
+      },
+      "passengers": {
+        "datang": 16714,
+        "berangkat": 17590
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 48
+      },
+      "cargo_kg": {
+        "datang": 41876,
+        "berangkat": 20786
+      },
+      "baggage_kg": {
+        "datang": 128921,
+        "berangkat": 115818
+      },
+      "mail_kg": {
+        "datang": 1,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2026,
+    "month": 6,
+    "period": "2026-06",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2026-06",
+    "fetched_at_utc": "2026-12-07T03:32:50+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 170,
+        "berangkat": 169
+      },
+      "passengers": {
+        "datang": 19812,
+        "berangkat": 19782
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 14
+      },
+      "cargo_kg": {
+        "datang": 30453,
+        "berangkat": 17136
+      },
+      "baggage_kg": {
+        "datang": 152625,
+        "berangkat": 132621
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2026,
+    "month": 7,
+    "period": "2026-07",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2026-07",
+    "fetched_at_utc": "2026-12-07T03:32:50+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 178,
+        "berangkat": 179
+      },
+      "passengers": {
+        "datang": 20952,
+        "berangkat": 18784
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 19
+      },
+      "cargo_kg": {
+        "datang": 38835,
+        "berangkat": 19836
+      },
+      "baggage_kg": {
+        "datang": 171931,
+        "berangkat": 123954
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2026,
+    "month": 8,
+    "period": "2026-08",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2026-08",
+    "fetched_at_utc": "2026-12-07T03:32:50+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 104,
+        "berangkat": 101
+      },
+      "passengers": {
+        "datang": 11826,
+        "berangkat": 12579
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 26738,
+        "berangkat": 13998
+      },
+      "baggage_kg": {
+        "datang": 94372,
+        "berangkat": 1308301
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2026,
+    "month": 9,
+    "period": "2026-09",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2026-09",
+    "fetched_at_utc": "2026-12-07T03:32:50+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 77,
+        "berangkat": 79
+      },
+      "passengers": {
+        "datang": 8146,
+        "berangkat": 8511
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 15790,
+        "berangkat": 10160
+      },
+      "baggage_kg": {
+        "datang": 59082,
+        "berangkat": 53162
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2026,
+    "month": 10,
+    "period": "2026-10",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2026-10",
+    "fetched_at_utc": "2026-12-07T03:32:50+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 20,
+        "berangkat": 20
+      },
+      "passengers": {
+        "datang": 2019,
+        "berangkat": 2200
+      },
+      "passengers_transit": {
+        "datang": 1,
+        "berangkat": 16
+      },
+      "cargo_kg": {
+        "datang": 4255,
+        "berangkat": 4402
+      },
+      "baggage_kg": {
+        "datang": 19073,
+        "berangkat": 14385
+      },
+      "mail_kg": {
+        "datang": 4,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2026,
+    "month": 11,
+    "period": "2026-11",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2026-11",
+    "fetched_at_utc": "2026-12-07T03:32:50+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 61,
+        "berangkat": 64
+      },
+      "passengers": {
+        "datang": 7495,
+        "berangkat": 7710
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 16912,
+        "berangkat": 9648
+      },
+      "baggage_kg": {
+        "datang": 54832,
+        "berangkat": 48595
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  },
+  {
+    "airport": "BEJ",
+    "category": "domestik",
+    "year": 2026,
+    "month": 12,
+    "period": "2026-12",
+    "status": "OK",
+    "http_status": 200,
+    "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2026-12",
+    "fetched_at_utc": "2026-12-07T03:32:50+00:00",
+    "metrics": {
+      "flights": {
+        "datang": 3,
+        "berangkat": 3
+      },
+      "passengers": {
+        "datang": 454,
+        "berangkat": 504
+      },
+      "passengers_transit": {
+        "datang": 0,
+        "berangkat": 0
+      },
+      "cargo_kg": {
+        "datang": 1101,
+        "berangkat": 955
+      },
+      "baggage_kg": {
+        "datang": 2984,
+        "berangkat": 3008
+      },
+      "mail_kg": {
+        "datang": 0,
+        "berangkat": 0
+      }
+    },
+    "error": null
+  }
+]

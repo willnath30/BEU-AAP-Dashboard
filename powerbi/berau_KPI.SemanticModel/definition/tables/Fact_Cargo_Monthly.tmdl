@@ -1,0 +1,197 @@
+table Fact_Cargo_Monthly
+	lineageTag: 410c24a4-51d6-4673-9c94-fdfda00f842d
+
+	column Record_Key
+		dataType: string
+		lineageTag: 66cc6ce4-7bdb-4323-9fba-2a32a8d251c6
+		summarizeBy: none
+		sourceColumn: Record_Key
+
+		annotation SummarizationSetBy = Automatic
+
+	column Date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: e010db0f-95bf-48c6-8eae-740f5af2c44a
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Period
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 81f1d232-baf3-429f-8f09-327a27d12426
+		summarizeBy: none
+		sourceColumn: Period
+
+		variation Variation
+			isDefault
+			relationship: 586b8d0d-cc82-46e8-ae79-494f4205f780
+			defaultHierarchy: LocalDateTable_77f01193-b3d5-4c67-83e1-eaba2fc82c64.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: f1a3139c-4216-4865-ac0b-46af659d5492
+		summarizeBy: sum
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month
+		dataType: int64
+		formatString: 0
+		lineageTag: 2ac925a8-ae51-4712-a2d0-7698f7f2beb2
+		summarizeBy: sum
+		sourceColumn: Month
+
+		annotation SummarizationSetBy = Automatic
+
+	column Airport_Code
+		dataType: string
+		lineageTag: 5a617848-606c-49d8-87de-70fdab696d5a
+		summarizeBy: none
+		sourceColumn: Airport_Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column Category
+		dataType: string
+		lineageTag: 3da7d9dd-0c64-4a63-8707-ff60b1339b0e
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column Direction_Code
+		dataType: string
+		lineageTag: 63cd6196-93d3-440c-bca0-84c31ea508c3
+		summarizeBy: none
+		sourceColumn: Direction_Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column Direction_Label
+		dataType: string
+		lineageTag: afaf2874-2ba3-4fca-b8a8-f55e4d289bf6
+		summarizeBy: none
+		sourceColumn: Direction_Label
+
+		annotation SummarizationSetBy = Automatic
+
+	column Cargo_Kg
+		dataType: int64
+		formatString: 0
+		lineageTag: e9ceeea7-78d5-4542-9b1d-bf7421af834c
+		summarizeBy: sum
+		sourceColumn: Cargo_Kg
+
+		annotation SummarizationSetBy = Automatic
+
+	column Cargo_Ton
+		dataType: double
+		lineageTag: 376848b3-53f7-4d95-8007-a5d1e2563a04
+		summarizeBy: sum
+		sourceColumn: Cargo_Ton
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Flights
+		dataType: int64
+		formatString: 0
+		lineageTag: 3a350f86-8b06-41d7-bfda-7e00f8a8b483
+		summarizeBy: sum
+		sourceColumn: Flights
+
+		annotation SummarizationSetBy = Automatic
+
+	column Passengers
+		dataType: int64
+		formatString: 0
+		lineageTag: 79676336-d331-433c-afa0-6f756f5a59de
+		summarizeBy: sum
+		sourceColumn: Passengers
+
+		annotation SummarizationSetBy = Automatic
+
+	column Baggage_Kg
+		dataType: int64
+		formatString: 0
+		lineageTag: a3a948b9-56c2-41c4-9b64-e59961ae671d
+		summarizeBy: sum
+		sourceColumn: Baggage_Kg
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mail_Kg
+		dataType: int64
+		formatString: 0
+		lineageTag: f9359c33-6315-446d-abaf-f8449075c386
+		summarizeBy: sum
+		sourceColumn: Mail_Kg
+
+		annotation SummarizationSetBy = Automatic
+
+	column Cargo_Per_Flight_Kg
+		dataType: double
+		lineageTag: 7afb82e8-a694-4383-9738-fd6ab3174f9c
+		summarizeBy: sum
+		sourceColumn: Cargo_Per_Flight_Kg
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Source_ID
+		dataType: string
+		lineageTag: eec576bf-9dd4-4de9-82c4-17550d13e3c9
+		summarizeBy: none
+		sourceColumn: Source_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Source_URL
+		dataType: string
+		lineageTag: b9d7d88c-f7a5-4fd9-bdd3-dd9868aca4bc
+		summarizeBy: none
+		sourceColumn: Source_URL
+
+		annotation SummarizationSetBy = Automatic
+
+	column Fetched_At_UTC
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: db46c466-4ce9-4f02-8a59-1231aee6de88
+		summarizeBy: none
+		sourceColumn: Fetched_At_UTC
+
+		variation Variation
+			isDefault
+			relationship: d3c6912a-c016-473f-8927-02bba372103c
+			defaultHierarchy: LocalDateTable_c31e43f7-7fa9-4069-b8c7-eaec8f7d4203.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Fact_Cargo_Monthly = m
+		mode: import
+		source =
+				let
+				    SheetData = stg_Workbook{[Item="Fact_Cargo_Monthly", Kind="Sheet"]}[Data],
+				    PromotedHeaders = Table.PromoteHeaders(SheetData, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(PromotedHeaders,{{"Record_Key", type text}, {"Date", type date}, {"Period", type date}, {"Year", Int64.Type}, {"Month", Int64.Type}, {"Airport_Code", type text}, {"Category", type text}, {"Direction_Code", type text}, {"Direction_Label", type text}, {"Cargo_Kg", Int64.Type}, {"Cargo_Ton", type number}, {"Flights", Int64.Type}, {"Passengers", Int64.Type}, {"Baggage_Kg", Int64.Type}, {"Mail_Kg", Int64.Type}, {"Cargo_Per_Flight_Kg", type number}, {"Source_ID", type text}, {"Source_URL", type text}, {"Fetched_At_UTC", type datetime}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

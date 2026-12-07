@@ -1,0 +1,5 @@
+Source_ID,Source_Name,Institution,Tier,Precedence_Rank,Granularity,Update_Cadence,Portal_URL,Notes
+UPBU_OFFICIAL,BLU UPBU Data Resmi (Rekonsiliasi Primer),BLU UPBU Kelas I Kalimarau / APT Pranoto,Tier 1A,1,Bulanan,Bulanan / Permintaan PPID,https://hubud.kemenhub.go.id/upbu/kalimarau/,Sumber hulu primer dari manifest/SMU; otomatis menggantikan DJPU bila tersedia.
+BPS_STU_KALTIM,BPS Statistik Transportasi Udara Prov. Kaltim,Badan Pusat Statistik Provinsi Kalimantan Timur,Tier 1A,2,Tahunan (Audited),Tahunan (rilis Des T+1),https://kaltim.bps.go.id/,Baseline historis terkurasi negara & acuan validasi terminologi Bongkar/Muat.
+DJPU_LIVE,Kemenhub DJPU — Portal Lalu Lintas Angkutan Udara,"Direktorat Jenderal Perhubungan Udara, Kemenhub",Tier 1B,3,Bulanan (T+1 bulan),Bulanan (Otomatis via ETL),https://hubud.kemenhub.go.id/lalu-lintas,"Sumber bulanan publik paling terupdate; memisahkan Kargo, Bagasi, dan Pos per arah."
+SATU_DATA_BERAU,Portal Satu Data Kabupaten Berau,Pemerintah Kabupaten Berau,Tier 2,4,Tahunan,Tahunan,https://data.beraukab.go.id/,Cross-check total operasional tahunan Kabupaten Berau.

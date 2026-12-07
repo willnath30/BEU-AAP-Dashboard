@@ -1,0 +1,46 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "4964596123074be6c1ea",
+  "displayName": "2. Benchmark BEJ vs AAP",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F4F6F9'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "vis_p2_slicer_year",
+      "target": "vis_p2_chart_annual_compare",
+      "type": "NoFilter"
+    },
+    {
+      "source": "vis_p2_slicer_year",
+      "target": "vis_p2_chart_cargo_per_flight",
+      "type": "NoFilter"
+    }
+  ]
+}

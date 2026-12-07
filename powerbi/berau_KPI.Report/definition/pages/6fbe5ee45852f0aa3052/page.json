@@ -1,0 +1,51 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "6fbe5ee45852f0aa3052",
+  "displayName": "3. Tampilan HP (Mobile)",
+  "displayOption": "FitToWidth",
+  "height": 1580,
+  "width": 420,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F4F6F9'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "vis_mob_slicer_year",
+      "target": "vis_mob_chart_yoy",
+      "type": "NoFilter"
+    },
+    {
+      "source": "vis_mob_slicer_year",
+      "target": "vis_mob_chart_benchmark",
+      "type": "NoFilter"
+    },
+    {
+      "source": "vis_mob_slicer_airport",
+      "target": "vis_mob_chart_benchmark",
+      "type": "NoFilter"
+    }
+  ]
+}
