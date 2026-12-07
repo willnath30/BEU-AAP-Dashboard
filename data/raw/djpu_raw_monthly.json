@@ -8,7 +8,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2023-01",
-    "fetched_at_utc": "2026-12-07T03:32:51+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:18+00:00",
     "metrics": {
       "flights": {
         "datang": 279,
@@ -46,7 +46,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2023-02",
-    "fetched_at_utc": "2026-12-07T03:32:51+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:18+00:00",
     "metrics": {
       "flights": {
         "datang": 209,
@@ -84,7 +84,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2023-03",
-    "fetched_at_utc": "2026-12-07T03:32:51+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:18+00:00",
     "metrics": {
       "flights": {
         "datang": 235,
@@ -122,7 +122,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2023-04",
-    "fetched_at_utc": "2026-12-07T03:32:51+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:18+00:00",
     "metrics": {
       "flights": {
         "datang": 299,
@@ -160,7 +160,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2023-05",
-    "fetched_at_utc": "2026-12-07T03:32:51+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:19+00:00",
     "metrics": {
       "flights": {
         "datang": 302,
@@ -198,7 +198,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2023-06",
-    "fetched_at_utc": "2026-12-07T03:32:51+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:19+00:00",
     "metrics": {
       "flights": {
         "datang": 277,
@@ -236,7 +236,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2023-07",
-    "fetched_at_utc": "2026-12-07T03:32:51+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:19+00:00",
     "metrics": {
       "flights": {
         "datang": 330,
@@ -274,7 +274,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2023-08",
-    "fetched_at_utc": "2026-12-07T03:32:51+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:20+00:00",
     "metrics": {
       "flights": {
         "datang": 287,
@@ -312,7 +312,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2023-09",
-    "fetched_at_utc": "2026-12-07T03:32:52+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:20+00:00",
     "metrics": {
       "flights": {
         "datang": 280,
@@ -350,7 +350,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2023-10",
-    "fetched_at_utc": "2026-12-07T03:32:52+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:20+00:00",
     "metrics": {
       "flights": {
         "datang": 289,
@@ -388,7 +388,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2023-11",
-    "fetched_at_utc": "2026-12-07T03:32:52+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:20+00:00",
     "metrics": {
       "flights": {
         "datang": 301,
@@ -426,7 +426,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2023-12",
-    "fetched_at_utc": "2026-12-07T03:32:52+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:20+00:00",
     "metrics": {
       "flights": {
         "datang": 300,
@@ -464,7 +464,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2024-01",
-    "fetched_at_utc": "2026-12-07T03:32:52+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:21+00:00",
     "metrics": {
       "flights": {
         "datang": 307,
@@ -502,7 +502,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2024-02",
-    "fetched_at_utc": "2026-12-07T03:32:52+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:21+00:00",
     "metrics": {
       "flights": {
         "datang": 267,
@@ -540,7 +540,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2024-03",
-    "fetched_at_utc": "2026-12-07T03:32:52+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:21+00:00",
     "metrics": {
       "flights": {
         "datang": 281,
@@ -578,7 +578,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2024-04",
-    "fetched_at_utc": "2026-12-07T03:32:53+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:22+00:00",
     "metrics": {
       "flights": {
         "datang": 336,
@@ -616,7 +616,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2024-05",
-    "fetched_at_utc": "2026-12-07T03:32:53+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:22+00:00",
     "metrics": {
       "flights": {
         "datang": 299,
@@ -654,7 +654,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2024-06",
-    "fetched_at_utc": "2026-12-07T03:32:53+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:22+00:00",
     "metrics": {
       "flights": {
         "datang": 311,
@@ -692,7 +692,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2024-07",
-    "fetched_at_utc": "2026-12-07T03:32:53+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:22+00:00",
     "metrics": {
       "flights": {
         "datang": 356,
@@ -730,7 +730,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2024-08",
-    "fetched_at_utc": "2026-12-07T03:32:53+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:22+00:00",
     "metrics": {
       "flights": {
         "datang": 290,
@@ -768,7 +768,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2024-09",
-    "fetched_at_utc": "2026-12-07T03:32:53+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:23+00:00",
     "metrics": {
       "flights": {
         "datang": 284,
@@ -806,7 +806,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2024-10",
-    "fetched_at_utc": "2026-12-07T03:32:53+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:23+00:00",
     "metrics": {
       "flights": {
         "datang": 291,
@@ -844,7 +844,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2024-11",
-    "fetched_at_utc": "2026-12-07T03:32:53+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:23+00:00",
     "metrics": {
       "flights": {
         "datang": 307,
@@ -882,7 +882,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2024-12",
-    "fetched_at_utc": "2026-12-07T03:32:53+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:23+00:00",
     "metrics": {
       "flights": {
         "datang": 314,
@@ -920,7 +920,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2025-01",
-    "fetched_at_utc": "2026-12-07T03:32:54+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:23+00:00",
     "metrics": {
       "flights": {
         "datang": 276,
@@ -958,7 +958,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2025-02",
-    "fetched_at_utc": "2026-12-07T03:32:54+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:23+00:00",
     "metrics": {
       "flights": {
         "datang": 243,
@@ -996,7 +996,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2025-03",
-    "fetched_at_utc": "2026-12-07T03:32:54+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:24+00:00",
     "metrics": {
       "flights": {
         "datang": 263,
@@ -1034,7 +1034,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2025-04",
-    "fetched_at_utc": "2026-12-07T03:32:54+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:25+00:00",
     "metrics": {
       "flights": {
         "datang": 281,
@@ -1072,7 +1072,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2025-05",
-    "fetched_at_utc": "2026-12-07T03:32:54+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:25+00:00",
     "metrics": {
       "flights": {
         "datang": 275,
@@ -1110,7 +1110,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2025-06",
-    "fetched_at_utc": "2026-12-07T03:32:54+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:25+00:00",
     "metrics": {
       "flights": {
         "datang": 264,
@@ -1148,7 +1148,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2025-07",
-    "fetched_at_utc": "2026-12-07T03:32:54+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:25+00:00",
     "metrics": {
       "flights": {
         "datang": 302,
@@ -1186,7 +1186,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2025-08",
-    "fetched_at_utc": "2026-12-07T03:32:54+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:25+00:00",
     "metrics": {
       "flights": {
         "datang": 319,
@@ -1224,7 +1224,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2025-09",
-    "fetched_at_utc": "2026-12-07T03:32:54+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:25+00:00",
     "metrics": {
       "flights": {
         "datang": 293,
@@ -1262,7 +1262,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2025-10",
-    "fetched_at_utc": "2026-12-07T03:32:55+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:26+00:00",
     "metrics": {
       "flights": {
         "datang": 356,
@@ -1300,7 +1300,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2025-11",
-    "fetched_at_utc": "2026-12-07T03:32:55+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:26+00:00",
     "metrics": {
       "flights": {
         "datang": 349,
@@ -1338,7 +1338,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2025-12",
-    "fetched_at_utc": "2026-12-07T03:32:55+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:26+00:00",
     "metrics": {
       "flights": {
         "datang": 364,
@@ -1376,7 +1376,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2026-01",
-    "fetched_at_utc": "2026-12-07T03:32:55+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:26+00:00",
     "metrics": {
       "flights": {
         "datang": 325,
@@ -1414,7 +1414,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2026-02",
-    "fetched_at_utc": "2026-12-07T03:32:55+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:26+00:00",
     "metrics": {
       "flights": {
         "datang": 295,
@@ -1452,7 +1452,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2026-03",
-    "fetched_at_utc": "2026-12-07T03:32:55+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:26+00:00",
     "metrics": {
       "flights": {
         "datang": 337,
@@ -1490,7 +1490,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2026-04",
-    "fetched_at_utc": "2026-12-07T03:32:55+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:27+00:00",
     "metrics": {
       "flights": {
         "datang": 310,
@@ -1528,7 +1528,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2026-05",
-    "fetched_at_utc": "2026-12-07T03:32:56+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:27+00:00",
     "metrics": {
       "flights": {
         "datang": 280,
@@ -1566,7 +1566,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2026-06",
-    "fetched_at_utc": "2026-12-07T03:32:56+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:27+00:00",
     "metrics": {
       "flights": {
         "datang": 326,
@@ -1604,7 +1604,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2026-07",
-    "fetched_at_utc": "2026-12-07T03:32:56+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:27+00:00",
     "metrics": {
       "flights": {
         "datang": 329,
@@ -1642,7 +1642,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2026-08",
-    "fetched_at_utc": "2026-12-07T03:32:56+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:28+00:00",
     "metrics": {
       "flights": {
         "datang": 196,
@@ -1680,7 +1680,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2026-09",
-    "fetched_at_utc": "2026-12-07T03:32:56+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:28+00:00",
     "metrics": {
       "flights": {
         "datang": 136,
@@ -1718,7 +1718,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2026-10",
-    "fetched_at_utc": "2026-12-07T03:32:56+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:28+00:00",
     "metrics": {
       "flights": {
         "datang": 137,
@@ -1756,7 +1756,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2026-11",
-    "fetched_at_utc": "2026-12-07T03:32:56+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:29+00:00",
     "metrics": {
       "flights": {
         "datang": 236,
@@ -1794,7 +1794,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=AAP&category=domestik&period=2026-12",
-    "fetched_at_utc": "2026-12-07T03:32:57+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:29+00:00",
     "metrics": {
       "flights": {
         "datang": 17,
@@ -1832,7 +1832,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2023-01",
-    "fetched_at_utc": "2026-12-07T03:32:43+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:06+00:00",
     "metrics": {
       "flights": {
         "datang": 231,
@@ -1870,7 +1870,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2023-02",
-    "fetched_at_utc": "2026-12-07T03:32:43+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:06+00:00",
     "metrics": {
       "flights": {
         "datang": 209,
@@ -1908,7 +1908,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2023-03",
-    "fetched_at_utc": "2026-12-07T03:32:43+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:06+00:00",
     "metrics": {
       "flights": {
         "datang": 237,
@@ -1946,7 +1946,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2023-04",
-    "fetched_at_utc": "2026-12-07T03:32:43+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:06+00:00",
     "metrics": {
       "flights": {
         "datang": 235,
@@ -1984,7 +1984,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2023-05",
-    "fetched_at_utc": "2026-12-07T03:32:43+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:06+00:00",
     "metrics": {
       "flights": {
         "datang": 283,
@@ -2022,7 +2022,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2023-06",
-    "fetched_at_utc": "2026-12-07T03:32:43+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:06+00:00",
     "metrics": {
       "flights": {
         "datang": 256,
@@ -2060,7 +2060,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2023-07",
-    "fetched_at_utc": "2026-12-07T03:32:44+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:08+00:00",
     "metrics": {
       "flights": {
         "datang": 270,
@@ -2098,7 +2098,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2023-08",
-    "fetched_at_utc": "2026-12-07T03:32:44+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:08+00:00",
     "metrics": {
       "flights": {
         "datang": 256,
@@ -2136,7 +2136,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2023-09",
-    "fetched_at_utc": "2026-12-07T03:32:44+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:08+00:00",
     "metrics": {
       "flights": {
         "datang": 281,
@@ -2174,7 +2174,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2023-10",
-    "fetched_at_utc": "2026-12-07T03:32:44+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:08+00:00",
     "metrics": {
       "flights": {
         "datang": 264,
@@ -2212,7 +2212,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2023-11",
-    "fetched_at_utc": "2026-12-07T03:32:45+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:08+00:00",
     "metrics": {
       "flights": {
         "datang": 261,
@@ -2250,7 +2250,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2023-12",
-    "fetched_at_utc": "2026-12-07T03:32:45+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:08+00:00",
     "metrics": {
       "flights": {
         "datang": 233,
@@ -2288,7 +2288,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2024-01",
-    "fetched_at_utc": "2026-12-07T03:32:45+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:09+00:00",
     "metrics": {
       "flights": {
         "datang": 194,
@@ -2326,7 +2326,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2024-02",
-    "fetched_at_utc": "2026-12-07T03:32:45+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:09+00:00",
     "metrics": {
       "flights": {
         "datang": 207,
@@ -2364,7 +2364,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2024-03",
-    "fetched_at_utc": "2026-12-07T03:32:45+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:09+00:00",
     "metrics": {
       "flights": {
         "datang": 196,
@@ -2402,7 +2402,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2024-04",
-    "fetched_at_utc": "2026-12-07T03:32:45+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:09+00:00",
     "metrics": {
       "flights": {
         "datang": 212,
@@ -2440,7 +2440,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2024-05",
-    "fetched_at_utc": "2026-12-07T03:32:45+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:09+00:00",
     "metrics": {
       "flights": {
         "datang": 223,
@@ -2478,7 +2478,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2024-06",
-    "fetched_at_utc": "2026-12-07T03:32:46+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:09+00:00",
     "metrics": {
       "flights": {
         "datang": 223,
@@ -2516,7 +2516,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2024-07",
-    "fetched_at_utc": "2026-12-07T03:32:46+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:11+00:00",
     "metrics": {
       "flights": {
         "datang": 271,
@@ -2554,7 +2554,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2024-08",
-    "fetched_at_utc": "2026-12-07T03:32:46+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:11+00:00",
     "metrics": {
       "flights": {
         "datang": 219,
@@ -2592,7 +2592,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2024-09",
-    "fetched_at_utc": "2026-12-07T03:32:46+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:11+00:00",
     "metrics": {
       "flights": {
         "datang": 225,
@@ -2630,7 +2630,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2024-10",
-    "fetched_at_utc": "2026-12-07T03:32:46+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:11+00:00",
     "metrics": {
       "flights": {
         "datang": 248,
@@ -2668,7 +2668,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2024-11",
-    "fetched_at_utc": "2026-12-07T03:32:47+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:11+00:00",
     "metrics": {
       "flights": {
         "datang": 230,
@@ -2706,7 +2706,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2024-12",
-    "fetched_at_utc": "2026-12-07T03:32:47+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:11+00:00",
     "metrics": {
       "flights": {
         "datang": 249,
@@ -2744,7 +2744,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2025-01",
-    "fetched_at_utc": "2026-12-07T03:32:47+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:12+00:00",
     "metrics": {
       "flights": {
         "datang": 226,
@@ -2782,7 +2782,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2025-02",
-    "fetched_at_utc": "2026-12-07T03:32:47+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:12+00:00",
     "metrics": {
       "flights": {
         "datang": 185,
@@ -2820,7 +2820,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2025-03",
-    "fetched_at_utc": "2026-12-07T03:32:47+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:12+00:00",
     "metrics": {
       "flights": {
         "datang": 200,
@@ -2858,7 +2858,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2025-04",
-    "fetched_at_utc": "2026-12-07T03:32:48+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:12+00:00",
     "metrics": {
       "flights": {
         "datang": 252,
@@ -2896,7 +2896,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2025-05",
-    "fetched_at_utc": "2026-12-07T03:32:48+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:12+00:00",
     "metrics": {
       "flights": {
         "datang": 232,
@@ -2934,7 +2934,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2025-06",
-    "fetched_at_utc": "2026-12-07T03:32:48+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:12+00:00",
     "metrics": {
       "flights": {
         "datang": 225,
@@ -2972,7 +2972,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2025-07",
-    "fetched_at_utc": "2026-12-07T03:32:48+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:13+00:00",
     "metrics": {
       "flights": {
         "datang": 243,
@@ -3010,7 +3010,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2025-08",
-    "fetched_at_utc": "2026-12-07T03:32:48+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:14+00:00",
     "metrics": {
       "flights": {
         "datang": 216,
@@ -3048,7 +3048,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2025-09",
-    "fetched_at_utc": "2026-12-07T03:32:48+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:14+00:00",
     "metrics": {
       "flights": {
         "datang": 214,
@@ -3086,7 +3086,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2025-10",
-    "fetched_at_utc": "2026-12-07T03:32:49+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:14+00:00",
     "metrics": {
       "flights": {
         "datang": 254,
@@ -3124,7 +3124,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2025-11",
-    "fetched_at_utc": "2026-12-07T03:32:49+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:14+00:00",
     "metrics": {
       "flights": {
         "datang": 213,
@@ -3162,7 +3162,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2025-12",
-    "fetched_at_utc": "2026-12-07T03:32:49+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:14+00:00",
     "metrics": {
       "flights": {
         "datang": 216,
@@ -3200,7 +3200,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2026-01",
-    "fetched_at_utc": "2026-12-07T03:32:49+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:15+00:00",
     "metrics": {
       "flights": {
         "datang": 199,
@@ -3238,7 +3238,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2026-02",
-    "fetched_at_utc": "2026-12-07T03:32:49+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:15+00:00",
     "metrics": {
       "flights": {
         "datang": 154,
@@ -3276,7 +3276,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2026-03",
-    "fetched_at_utc": "2026-12-07T03:32:49+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:15+00:00",
     "metrics": {
       "flights": {
         "datang": 192,
@@ -3314,7 +3314,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2026-04",
-    "fetched_at_utc": "2026-12-07T03:32:49+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:15+00:00",
     "metrics": {
       "flights": {
         "datang": 173,
@@ -3352,7 +3352,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2026-05",
-    "fetched_at_utc": "2026-12-07T03:32:50+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:15+00:00",
     "metrics": {
       "flights": {
         "datang": 154,
@@ -3390,7 +3390,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2026-06",
-    "fetched_at_utc": "2026-12-07T03:32:50+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:15+00:00",
     "metrics": {
       "flights": {
         "datang": 170,
@@ -3428,7 +3428,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2026-07",
-    "fetched_at_utc": "2026-12-07T03:32:50+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:16+00:00",
     "metrics": {
       "flights": {
         "datang": 178,
@@ -3466,7 +3466,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2026-08",
-    "fetched_at_utc": "2026-12-07T03:32:50+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:16+00:00",
     "metrics": {
       "flights": {
         "datang": 104,
@@ -3504,7 +3504,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2026-09",
-    "fetched_at_utc": "2026-12-07T03:32:50+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:16+00:00",
     "metrics": {
       "flights": {
         "datang": 77,
@@ -3542,7 +3542,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2026-10",
-    "fetched_at_utc": "2026-12-07T03:32:50+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:17+00:00",
     "metrics": {
       "flights": {
         "datang": 20,
@@ -3580,7 +3580,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2026-11",
-    "fetched_at_utc": "2026-12-07T03:32:50+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:17+00:00",
     "metrics": {
       "flights": {
         "datang": 61,
@@ -3618,7 +3618,7 @@
     "status": "OK",
     "http_status": 200,
     "source_url": "https://hubud.kemenhub.go.id/lalu-lintas?bandara=BEJ&category=domestik&period=2026-12",
-    "fetched_at_utc": "2026-12-07T03:32:50+00:00",
+    "fetched_at_utc": "2026-12-07T06:30:17+00:00",
     "metrics": {
       "flights": {
         "datang": 3,
